@@ -1,0 +1,34 @@
+#health
+curl 'https://www.amazon.co.uk/s/query?dc&i=drugstore&page=2&qid=1773428653&ref=is_ps_1&rh=n%3A65801031%2Cp_6%3AA3P5ROKL5A1OLE%2Cp_36%3A-25500&rnid=66287031&xpid=KsabLXXMqtEr8' \
+  -H 'accept: text/html,image/webp,*/*' \
+  -H 'accept-language: en-GB,en-US;q=0.9,en;q=0.8' \
+  -H 'content-type: application/json' \
+  -b 'av-timezone=Europe/London; sid="uxeajlJbiebjr+kwwSs9gw==|zAcHRy8SEYThjDMY7l9mJafNPwUBJLltSc0yZNqH4zE="; session-id=258-9999214-2659016; ubid-acbuk=258-6683563-7382531; i18n-prefs=GBP; x-amz-captcha-1=1771167815011582; x-amz-captcha-2=4pFJZyXlarlm3rUTTNCJrw==; adobeujs-optin=%7B%22aam%22%3Atrue%2C%22adcloud%22%3Atrue%2C%22aa%22%3Atrue%2C%22campaign%22%3Afalse%2C%22ecid%22%3Atrue%2C%22livefyre%22%3Afalse%2C%22target%22%3Atrue%2C%22mediaaa%22%3Afalse%7D; AMCV_5E35755F5B7C1B910A495C46%40AdobeOrg=179643557%7CMCIDTS%7C20504%7CMCMID%7C46843396787015343481708535304622141378%7CMCAAMLH-1772126769%7C6%7CMCAAMB-1772126769%7CRKhpRz8krg2tLO6pguXWp5olkAcUniQYPHaMWWgdJ3xzPWQmdj0y%7CMCOPTOUT-1771529169s%7CNONE%7CvVersion%7C5.5.0; adcloud={%22_les_v%22:%22y%2Camazon.co.uk%2C1771523769%22}; mbox=session#07e60fd7741241019427d4a44abf399c#1771523831|PC#07e60fd7741241019427d4a44abf399c.37_0#1834766771; rx=AQCkCqiajoZLHW0hMKCb0OLopag=@Ac2brGk=; cwr_u=811c58e4-3941-431c-b7bf-a879cfcc17cc; ttc=1773090221234; AMCV_A7493BC75245ACD20A490D4D%40AdobeOrg=1585540135%7CMCIDTS%7C20522%7CMCMID%7C54414993268015296872104279568591001625%7CMCAAMLH-1773784448%7C6%7CMCAAMB-1773784448%7CRKhpRz8krg2tLO6pguXWp5olkAcUniQYPHaMWWgdJ3xzPWQmdj0y%7CMCOPTOUT-1773186848s%7CNONE%7CMCAID%7CNONE%7CvVersion%7C4.4.0; s_ev15=%5B%5B%27NSGoogle%27%2C%271773179736015%27%5D%5D; lc-acbuk=en_GB; sso-state-acbuk=Xdsso|ZQGEyFCJpvxQerbgCF3ngEYr6sKtRgPTTmmuuTpxxYNrqEaYAtMI1nIm2gOBYSwJepZLM7mfIafHxD1MONKRBdoUoaN0CZmce_XxJfkM4DM00-xI; at-acbuk=Atza|gQB3cPINAwEBAL5jRvKHIttCJ5J5ByFUE4EiFCoGe0f-5OS_XD7jcRnijo5SFZEsKv9SC3PWEbaBScizppY_0c5zs2YtyEJExEsfl4Gpr0HWBqI0iRj9YvIwerY8tYL5lB3Bt92AGIS39BgDSraJqlhhyrzpkl4ysXqW61P1nBq6P12rV6kmNdbX73tTwDwjb3dmhoWxCXgUOLRCcXiC2kL0fpTH6-VTocsW_OLI_MNp-pzInjb6iWMejl5h7MLFw1Qkvq6QBdVRw1BiIQz_JsmqOr0FJGypbzQ4SVBIOb5WeU2mZuaDUeLFAvwl3BRzVBQdmvi59ssNUDeDpfeEFVN7REDsZrpF_PFw9jHwSIBh0cXneyrI3rcU3zD11sChl-_sTq0ul132xuJC9kHGkD_DF6-h_d-gysv9FMWpTCv64EaA; sess-at-acbuk=DnapB0Ka9bWkLBvQalgU+ceRp2DVqfp91w6Kg176DJw=; sst-acbuk=Sst1|PQJnINYF8hDoTzeXoXGWWpFWDIvFlsAXoWkHG603xwDMc6ngFVsTfy1rTicqKBixhd893SIOHU_p76cdfCoMx9J3x9rSfKmQG_0wKu4Td8SlJoAPi8IQa94EJT8MthGfpnb6DHqu8BsxDme93hCipDJWjbkr4Np2mCRC4nnOGrq4C7Iq04N0HN1X9B6fmq6ugVoEVckExc8HuCpY7YFs27vHULk5O2Drolj-IC12o7dJNZXmfjzt_kqm3KtL4pp6xFpt1Cps-itLlV-yXLzMfre5NFLk0laOinQti8YskRKX5mFMOEjRWlrc6fbq1NCWiPSRx1rSaZw_Gj4ThKq5SuiZMKM49egI8-zQnhRkuTukCgg; session-id-time=2082787201l; ph_phc_tGCcl9SINhy3N0zy98fdlWrc1ppQ67KJ8pZMzVZOECH_posthog=%7B%22distinct_id%22%3A%22amzn1.account.ocid.A314OZCIOAXLY7%22%2C%22%24sesid%22%3A%5B1773427542142%2C%22019ce884-a746-7034-9ead-965e0cde8adf%22%2C1773427533638%5D%2C%22%24epp%22%3Atrue%7D; session-token="HWY5pqP7pgP9YNZQwl//HUa5Saa1m3uSSMkcBTdcLfVH176FdBcnY8R/GBbrTFiWoDM9FnDa5ymyfjvBlo01xBeVG4wonqt8Vllp4/VwAEZ1HaAuNoYq5yGtHpdG8fpBZTLw9QCS1kiqgsUViA6wpbylTPa4ohGCaR23B7w6eUvHLKiuTdbr0fASXCTYQkqXXrNgopaaKXrSimUOCrnviNxmLp0j75DIUkQXwH3fTBvuAlyRvbnS9oX3C/AThc2jR799dXoXhZE="; x-acbuk="eHoG?5kQTpQAfWYr7KfVuntcjXLs2kWBjcaoST3ff?eIO98SAv5KEqAbPdoCdbpP"; rxc=AHUAebztCyRXPnuJnys; csm-hit=s-N3KDWARCFWRBDT13FC13|1773428653641' \
+  -H 'device-memory: 8' \
+  -H 'dnt: 1' \
+  -H 'downlink: 10' \
+  -H 'dpr: 2' \
+  -H 'ect: 4g' \
+  -H 'origin: https://www.amazon.co.uk' \
+  -H 'priority: u=1, i' \
+  -H 'referer: https://www.amazon.co.uk/s?i=drugstore&rh=n%3A65801031%2Cp_6%3AA3P5ROKL5A1OLE%2Cp_36%3A-25500&dc&qid=1773428641&rnid=66287031&ref=sr_nr_p_36_0_0' \
+  -H 'rtt: 0' \
+  -H 'sec-ch-device-memory: 8' \
+  -H 'sec-ch-dpr: 2' \
+  -H 'sec-ch-ua: "Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"' \
+  -H 'sec-ch-ua-full-version-list: "Not:A-Brand";v="99.0.0.0", "Google Chrome";v="145.0.7632.162", "Chromium";v="145.0.7632.162"' \
+  -H 'sec-ch-ua-mobile: ?1' \
+  -H 'sec-ch-ua-platform: "Android"' \
+  -H 'sec-ch-ua-platform-version: "6.0"' \
+  -H 'sec-ch-viewport-width: 718' \
+  -H 'sec-fetch-dest: empty' \
+  -H 'sec-fetch-mode: cors' \
+  -H 'sec-fetch-site: same-origin' \
+  -H 'user-agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.36' \
+  -H 'viewport-width: 718' \
+  -H 'x-amazon-rush-fingerprints: AmazonRushAssetLoader:1202F8AA9B9E3A62A246BF3FA42812770110C222|AmazonRushFramework:D6A6B81B763328217CB24CDF83125BE601C077F8|AmazonRushRouter:892874990A4961ADFDC16523022A5AFBBBF56394' \
+  -H 'x-amazon-s-fallback-url: https://www.amazon.co.uk/s?dc&i=drugstore&page=2&qid=1773428653&ref=is_ps_1&rh=n%3A65801031%2Cp_6%3AA3P5ROKL5A1OLE%2Cp_36%3A-25500&rnid=66287031&xpid=KsabLXXMqtEr8' \
+  -H 'x-amazon-s-mismatch-behavior: FALLBACK' \
+  -H 'x-amazon-s-swrs-version: 2309DBE26443B15739529121A84B3FC0,D41D8CD98F00B204E9800998ECF8427E' \
+  -H 'x-requested-with: XMLHttpRequest' \
+  --data-raw '{"progressiveScroll":true,"wIndexMainSlot":29,"customer-action":"pagination"}'

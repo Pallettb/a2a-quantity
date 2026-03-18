@@ -1,0 +1,384 @@
+#activity and entertainment
+curl 'https://www.amazon.co.uk/s/query?dc&i=baby&page=2&qid=1773474212&ref=is_ps_1&rh=n%3A59624031%2Cn%3A60046031%2Cp_36%3A-25000%2Cp_6%3AA3P5ROKL5A1OLE&rnid=59624031&xpid=gdNNAYvOaV1U1' \
+  -H 'accept: text/html,image/webp,*/*' \
+  -H 'accept-language: en-GB,en-US;q=0.9,en;q=0.8' \
+  -H 'content-type: application/json' \
+  -b 'av-timezone=Europe/London; sid="uxeajlJbiebjr+kwwSs9gw==|zAcHRy8SEYThjDMY7l9mJafNPwUBJLltSc0yZNqH4zE="; session-id=258-9999214-2659016; ubid-acbuk=258-6683563-7382531; x-amz-captcha-1=1771167815011582; x-amz-captcha-2=4pFJZyXlarlm3rUTTNCJrw==; adobeujs-optin=%7B%22aam%22%3Atrue%2C%22adcloud%22%3Atrue%2C%22aa%22%3Atrue%2C%22campaign%22%3Afalse%2C%22ecid%22%3Atrue%2C%22livefyre%22%3Afalse%2C%22target%22%3Atrue%2C%22mediaaa%22%3Afalse%7D; AMCV_5E35755F5B7C1B910A495C46%40AdobeOrg=179643557%7CMCIDTS%7C20504%7CMCMID%7C46843396787015343481708535304622141378%7CMCAAMLH-1772126769%7C6%7CMCAAMB-1772126769%7CRKhpRz8krg2tLO6pguXWp5olkAcUniQYPHaMWWgdJ3xzPWQmdj0y%7CMCOPTOUT-1771529169s%7CNONE%7CvVersion%7C5.5.0; adcloud={%22_les_v%22:%22y%2Camazon.co.uk%2C1771523769%22}; mbox=session#07e60fd7741241019427d4a44abf399c#1771523831|PC#07e60fd7741241019427d4a44abf399c.37_0#1834766771; rx=AQCkCqiajoZLHW0hMKCb0OLopag=@Ac2brGk=; cwr_u=811c58e4-3941-431c-b7bf-a879cfcc17cc; ttc=1773090221234; AMCV_A7493BC75245ACD20A490D4D%40AdobeOrg=1585540135%7CMCIDTS%7C20522%7CMCMID%7C54414993268015296872104279568591001625%7CMCAAMLH-1773784448%7C6%7CMCAAMB-1773784448%7CRKhpRz8krg2tLO6pguXWp5olkAcUniQYPHaMWWgdJ3xzPWQmdj0y%7CMCOPTOUT-1773186848s%7CNONE%7CMCAID%7CNONE%7CvVersion%7C4.4.0; s_ev15=%5B%5B%27NSGoogle%27%2C%271773179736015%27%5D%5D; ph_phc_tGCcl9SINhy3N0zy98fdlWrc1ppQ67KJ8pZMzVZOECH_posthog=%7B%22distinct_id%22%3A%22amzn1.account.ocid.A314OZCIOAXLY7%22%2C%22%24sesid%22%3A%5B1773427542142%2C%22019ce884-a746-7034-9ead-965e0cde8adf%22%2C1773427533638%5D%2C%22%24epp%22%3Atrue%7D; lc-acbuk=en_GB; i18n-prefs=GBP; sso-state-acbuk=Xdsso|ZQHE2QRZQK6ucYXQ6xkLLdUiCchBYpWfJ-_0dn3aw_jCrPJEtD2j3BZBx7HR7bBPj0tgpYF2JVqYom1UiJsPkPk7JUoy5cZzabbCsFzbL0LcHmwO; at-acbuk=Atza|gQDcDeVJAwEBAvVZew4tIHFYT9H3sh-QgSAfau3-3QO9w0B-M253sVN8zQvVjxXJ0SKX8tongVHkwvQN4TDVUrtvChX-L7_hEYkhe5WIYFQt18M-FgpL8Lf7KOw9kKGKixbjfikrxqtAiWUHEVIoBg4Em3H1L1ZkXo4DmmF5llnzIGxRGoUZx1w2SNS8oP-htEXdQTGI-epBm-ozUoJEZ6j1vwMl04P1MOSMsn8T7hezWelXEcdx6m-Or0lCq2Xx1_YaieJr9ct0Gcjtlu08uyvjgNZbCR0u2Me22AERiTd97RZ2f15sxj0EcKGrMpjeDdJH5_S-h2TbHVwFRpBNtf-hv_1CIf2nDEDMO5Ie6_H5e7lvQn-WdtIQ7tq5kIXDVzfjJ4fwhj1iiWICBhWFp8_GwBCEh3qScA254pVe4-ldiQEMUJRyb5rw; sess-at-acbuk=DLUYo3CYdKscZXODu09t9OmdKcHkVhUSqkXsmabJtzA=; sst-acbuk=Sst1|PQIKzJ8kDe4PiRUnljBWrQXlCRm4St4__hjSfqQ9StWIb1k2mv1Mk-P3rplSyxR9cpzr6eEIVduhFsKXU8C-QzWGjfWV7KVZS6D71rtTKkp-4-5cWU8_cG45HFwZcrMH7d24iIWicWsL5DJVEKhpzi13OK-XycQkE0o7n8TVjDWquNu6xLDGDGmpbEslZyXwEPbh44ykxEFI6Ek7nk4pt4WUV2XygTpvPLBw5jdrgXGocXBh2AKd2Tjg73Dl1-pq5NFueKQFQyDYI58uSSiBSKXD3lUJFvq4Hqx_mIUGwUYq-Jg; session-id-time=2082787201l; session-token="WJj4L59M3z73q73kP5qN5itWtt+co2HEzbdtMysnZ4tu489uIGTx2NFrKA6jzpYRBus8NEZTWIlYZRXRYjLMHwOeYOfcbh9tTT/+W/zKNn1gBEN6D8MkCGaG34dagJN7zZKTE1E/rEBehuKyeLn3S5S2HE3xtJpZLcDDx0EAgkG4IkuGklUTXuYYJ1WMMJq6onYXqgng5rci90j05bpxKPCmAa91rgGDmQddd6+WYfNVSH/Cck/B4XLM5YA3p+af4DutDjTx34c="; x-acbuk="4j1wrRMt0esa9BSi9mDIf1ghFIqo7nwvwEb4j9zIbpQjclBHXu2W05Y@Ax91YiYf"; rxc=AHUAebzlRSVXPnuJayw; csm-hit=s-0STEFZQN5D8PNMSD95QN|1773474213884' \
+  -H 'device-memory: 8' \
+  -H 'dnt: 1' \
+  -H 'downlink: 10' \
+  -H 'dpr: 2' \
+  -H 'ect: 4g' \
+  -H 'origin: https://www.amazon.co.uk' \
+  -H 'priority: u=1, i' \
+  -H 'referer: https://www.amazon.co.uk/s?i=baby&rh=n%3A59624031%2Cn%3A60046031%2Cp_36%3A-25000%2Cp_6%3AA3P5ROKL5A1OLE&dc&ds=v1%3AnzzgLiBUi5jpNsSnmQ6UeDAcqgBtKCOcTxxyYJ%2FDtAc&qid=1773474192&rnid=59624031&ref=sr_nr_n_1' \
+  -H 'rtt: 50' \
+  -H 'sec-ch-device-memory: 8' \
+  -H 'sec-ch-dpr: 2' \
+  -H 'sec-ch-ua: "Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"' \
+  -H 'sec-ch-ua-full-version-list: "Not:A-Brand";v="99.0.0.0", "Google Chrome";v="145.0.7632.162", "Chromium";v="145.0.7632.162"' \
+  -H 'sec-ch-ua-mobile: ?1' \
+  -H 'sec-ch-ua-platform: "Android"' \
+  -H 'sec-ch-ua-platform-version: "6.0"' \
+  -H 'sec-ch-viewport-width: 718' \
+  -H 'sec-fetch-dest: empty' \
+  -H 'sec-fetch-mode: cors' \
+  -H 'sec-fetch-site: same-origin' \
+  -H 'user-agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.36' \
+  -H 'viewport-width: 718' \
+  -H 'x-amazon-rush-fingerprints: AmazonRushAssetLoader:1202F8AA9B9E3A62A246BF3FA42812770110C222|AmazonRushFramework:621B9D06699A859AE9596BD416D32E027F5D6887|AmazonRushRouter:7F46928D7BB05F83EBBEE2D03631C5A4421B06E7' \
+  -H 'x-amazon-s-fallback-url: https://www.amazon.co.uk/s?dc&i=baby&page=2&qid=1773474212&ref=is_ps_1&rh=n%3A59624031%2Cn%3A60046031%2Cp_36%3A-25000%2Cp_6%3AA3P5ROKL5A1OLE&rnid=59624031&xpid=gdNNAYvOaV1U1' \
+  -H 'x-amazon-s-mismatch-behavior: FALLBACK' \
+  -H 'x-amazon-s-swrs-version: 1CD899FADDFF7D64D5E5D106DA0D6E7A,D41D8CD98F00B204E9800998ECF8427E' \
+  -H 'x-requested-with: XMLHttpRequest' \
+  --data-raw '{"progressiveScroll":true,"wIndexMainSlot":29,"customer-action":"query"}'
+
+#baby toys
+curl 'https://www.amazon.co.uk/s/query?dc&i=toys&page=2&qid=1773474238&ref=is_ps_1&rh=n%3A59624031%2Cn%3A364061031%2Cp_36%3A-25000%2Cp_6%3AA3P5ROKL5A1OLE&rnid=59624031&xpid=gpKYFgO-T1KBv' \
+  -H 'accept: text/html,image/webp,*/*' \
+  -H 'accept-language: en-GB,en-US;q=0.9,en;q=0.8' \
+  -H 'content-type: application/json' \
+  -b 'av-timezone=Europe/London; sid="uxeajlJbiebjr+kwwSs9gw==|zAcHRy8SEYThjDMY7l9mJafNPwUBJLltSc0yZNqH4zE="; session-id=258-9999214-2659016; ubid-acbuk=258-6683563-7382531; x-amz-captcha-1=1771167815011582; x-amz-captcha-2=4pFJZyXlarlm3rUTTNCJrw==; adobeujs-optin=%7B%22aam%22%3Atrue%2C%22adcloud%22%3Atrue%2C%22aa%22%3Atrue%2C%22campaign%22%3Afalse%2C%22ecid%22%3Atrue%2C%22livefyre%22%3Afalse%2C%22target%22%3Atrue%2C%22mediaaa%22%3Afalse%7D; AMCV_5E35755F5B7C1B910A495C46%40AdobeOrg=179643557%7CMCIDTS%7C20504%7CMCMID%7C46843396787015343481708535304622141378%7CMCAAMLH-1772126769%7C6%7CMCAAMB-1772126769%7CRKhpRz8krg2tLO6pguXWp5olkAcUniQYPHaMWWgdJ3xzPWQmdj0y%7CMCOPTOUT-1771529169s%7CNONE%7CvVersion%7C5.5.0; adcloud={%22_les_v%22:%22y%2Camazon.co.uk%2C1771523769%22}; mbox=session#07e60fd7741241019427d4a44abf399c#1771523831|PC#07e60fd7741241019427d4a44abf399c.37_0#1834766771; rx=AQCkCqiajoZLHW0hMKCb0OLopag=@Ac2brGk=; cwr_u=811c58e4-3941-431c-b7bf-a879cfcc17cc; ttc=1773090221234; AMCV_A7493BC75245ACD20A490D4D%40AdobeOrg=1585540135%7CMCIDTS%7C20522%7CMCMID%7C54414993268015296872104279568591001625%7CMCAAMLH-1773784448%7C6%7CMCAAMB-1773784448%7CRKhpRz8krg2tLO6pguXWp5olkAcUniQYPHaMWWgdJ3xzPWQmdj0y%7CMCOPTOUT-1773186848s%7CNONE%7CMCAID%7CNONE%7CvVersion%7C4.4.0; s_ev15=%5B%5B%27NSGoogle%27%2C%271773179736015%27%5D%5D; ph_phc_tGCcl9SINhy3N0zy98fdlWrc1ppQ67KJ8pZMzVZOECH_posthog=%7B%22distinct_id%22%3A%22amzn1.account.ocid.A314OZCIOAXLY7%22%2C%22%24sesid%22%3A%5B1773427542142%2C%22019ce884-a746-7034-9ead-965e0cde8adf%22%2C1773427533638%5D%2C%22%24epp%22%3Atrue%7D; lc-acbuk=en_GB; i18n-prefs=GBP; sso-state-acbuk=Xdsso|ZQHE2QRZQK6ucYXQ6xkLLdUiCchBYpWfJ-_0dn3aw_jCrPJEtD2j3BZBx7HR7bBPj0tgpYF2JVqYom1UiJsPkPk7JUoy5cZzabbCsFzbL0LcHmwO; at-acbuk=Atza|gQDcDeVJAwEBAvVZew4tIHFYT9H3sh-QgSAfau3-3QO9w0B-M253sVN8zQvVjxXJ0SKX8tongVHkwvQN4TDVUrtvChX-L7_hEYkhe5WIYFQt18M-FgpL8Lf7KOw9kKGKixbjfikrxqtAiWUHEVIoBg4Em3H1L1ZkXo4DmmF5llnzIGxRGoUZx1w2SNS8oP-htEXdQTGI-epBm-ozUoJEZ6j1vwMl04P1MOSMsn8T7hezWelXEcdx6m-Or0lCq2Xx1_YaieJr9ct0Gcjtlu08uyvjgNZbCR0u2Me22AERiTd97RZ2f15sxj0EcKGrMpjeDdJH5_S-h2TbHVwFRpBNtf-hv_1CIf2nDEDMO5Ie6_H5e7lvQn-WdtIQ7tq5kIXDVzfjJ4fwhj1iiWICBhWFp8_GwBCEh3qScA254pVe4-ldiQEMUJRyb5rw; sess-at-acbuk=DLUYo3CYdKscZXODu09t9OmdKcHkVhUSqkXsmabJtzA=; sst-acbuk=Sst1|PQIKzJ8kDe4PiRUnljBWrQXlCRm4St4__hjSfqQ9StWIb1k2mv1Mk-P3rplSyxR9cpzr6eEIVduhFsKXU8C-QzWGjfWV7KVZS6D71rtTKkp-4-5cWU8_cG45HFwZcrMH7d24iIWicWsL5DJVEKhpzi13OK-XycQkE0o7n8TVjDWquNu6xLDGDGmpbEslZyXwEPbh44ykxEFI6Ek7nk4pt4WUV2XygTpvPLBw5jdrgXGocXBh2AKd2Tjg73Dl1-pq5NFueKQFQyDYI58uSSiBSKXD3lUJFvq4Hqx_mIUGwUYq-Jg; session-id-time=2082787201l; session-token="WJj4L59M3z73q73kP5qN5itWtt+co2HEzbdtMysnZ4tu489uIGTx2NFrKA6jzpYRBus8NEZTWIlYZRXRYjLMHwOeYOfcbh9tTT/+W/zKNn1gBEN6D8MkCGaG34dagJN7zZKTE1E/rEBehuKyeLn3S5S2HE3xtJpZLcDDx0EAgkG4IkuGklUTXuYYJ1WMMJq6onYXqgng5rci90j05bpxKPCmAa91rgGDmQddd6+WYfNVSH/Cck/B4XLM5YA3p+af4DutDjTx34c="; x-acbuk="4j1wrRMt0esa9BSi9mDIf1ghFIqo7nwvwEb4j9zIbpQjclBHXu2W05Y@Ax91YiYf"; csm-hit=s-HC27CN890F3P0DWZNVZ4|1773474239491; rxc=ALZK+9oxAL3T6XP6DTg' \
+  -H 'device-memory: 8' \
+  -H 'dnt: 1' \
+  -H 'downlink: 10' \
+  -H 'dpr: 2' \
+  -H 'ect: 4g' \
+  -H 'origin: https://www.amazon.co.uk' \
+  -H 'priority: u=1, i' \
+  -H 'referer: https://www.amazon.co.uk/s?i=baby&rh=n%3A59624031%2Cn%3A364061031%2Cp_36%3A-25000%2Cp_6%3AA3P5ROKL5A1OLE&dc&ds=v1%3Adl38L30x5gjYWPWdgwRC%2BiWTVhdmusvLgWH%2BR7KSatM&qid=1773474192&rnid=59624031&ref=sr_nr_n_2' \
+  -H 'rtt: 50' \
+  -H 'sec-ch-device-memory: 8' \
+  -H 'sec-ch-dpr: 2' \
+  -H 'sec-ch-ua: "Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"' \
+  -H 'sec-ch-ua-full-version-list: "Not:A-Brand";v="99.0.0.0", "Google Chrome";v="145.0.7632.162", "Chromium";v="145.0.7632.162"' \
+  -H 'sec-ch-ua-mobile: ?1' \
+  -H 'sec-ch-ua-platform: "Android"' \
+  -H 'sec-ch-ua-platform-version: "6.0"' \
+  -H 'sec-ch-viewport-width: 718' \
+  -H 'sec-fetch-dest: empty' \
+  -H 'sec-fetch-mode: cors' \
+  -H 'sec-fetch-site: same-origin' \
+  -H 'user-agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.36' \
+  -H 'viewport-width: 718' \
+  -H 'x-amazon-rush-fingerprints: AmazonRushAssetLoader:1202F8AA9B9E3A62A246BF3FA42812770110C222|AmazonRushFramework:621B9D06699A859AE9596BD416D32E027F5D6887|AmazonRushRouter:7F46928D7BB05F83EBBEE2D03631C5A4421B06E7' \
+  -H 'x-amazon-s-fallback-url: https://www.amazon.co.uk/s?dc&i=toys&page=2&qid=1773474238&ref=is_ps_1&rh=n%3A59624031%2Cn%3A364061031%2Cp_36%3A-25000%2Cp_6%3AA3P5ROKL5A1OLE&rnid=59624031&xpid=gpKYFgO-T1KBv' \
+  -H 'x-amazon-s-mismatch-behavior: FALLBACK' \
+  -H 'x-amazon-s-swrs-version: 1CD899FADDFF7D64D5E5D106DA0D6E7A,D41D8CD98F00B204E9800998ECF8427E' \
+  -H 'x-requested-with: XMLHttpRequest' \
+  --data-raw '{"progressiveScroll":true,"wIndexMainSlot":29,"customer-action":"query"}'
+
+#car seats and accessories
+curl 'https://www.amazon.co.uk/s/query?dc&i=toys&page=2&qid=1773474238&ref=is_ps_1&rh=n%3A59624031%2Cn%3A364061031%2Cp_36%3A-25000%2Cp_6%3AA3P5ROKL5A1OLE&rnid=59624031&xpid=gpKYFgO-T1KBv' \
+  -H 'accept: text/html,image/webp,*/*' \
+  -H 'accept-language: en-GB,en-US;q=0.9,en;q=0.8' \
+  -H 'content-type: application/json' \
+  -b 'av-timezone=Europe/London; sid="uxeajlJbiebjr+kwwSs9gw==|zAcHRy8SEYThjDMY7l9mJafNPwUBJLltSc0yZNqH4zE="; session-id=258-9999214-2659016; ubid-acbuk=258-6683563-7382531; x-amz-captcha-1=1771167815011582; x-amz-captcha-2=4pFJZyXlarlm3rUTTNCJrw==; adobeujs-optin=%7B%22aam%22%3Atrue%2C%22adcloud%22%3Atrue%2C%22aa%22%3Atrue%2C%22campaign%22%3Afalse%2C%22ecid%22%3Atrue%2C%22livefyre%22%3Afalse%2C%22target%22%3Atrue%2C%22mediaaa%22%3Afalse%7D; AMCV_5E35755F5B7C1B910A495C46%40AdobeOrg=179643557%7CMCIDTS%7C20504%7CMCMID%7C46843396787015343481708535304622141378%7CMCAAMLH-1772126769%7C6%7CMCAAMB-1772126769%7CRKhpRz8krg2tLO6pguXWp5olkAcUniQYPHaMWWgdJ3xzPWQmdj0y%7CMCOPTOUT-1771529169s%7CNONE%7CvVersion%7C5.5.0; adcloud={%22_les_v%22:%22y%2Camazon.co.uk%2C1771523769%22}; mbox=session#07e60fd7741241019427d4a44abf399c#1771523831|PC#07e60fd7741241019427d4a44abf399c.37_0#1834766771; rx=AQCkCqiajoZLHW0hMKCb0OLopag=@Ac2brGk=; cwr_u=811c58e4-3941-431c-b7bf-a879cfcc17cc; ttc=1773090221234; AMCV_A7493BC75245ACD20A490D4D%40AdobeOrg=1585540135%7CMCIDTS%7C20522%7CMCMID%7C54414993268015296872104279568591001625%7CMCAAMLH-1773784448%7C6%7CMCAAMB-1773784448%7CRKhpRz8krg2tLO6pguXWp5olkAcUniQYPHaMWWgdJ3xzPWQmdj0y%7CMCOPTOUT-1773186848s%7CNONE%7CMCAID%7CNONE%7CvVersion%7C4.4.0; s_ev15=%5B%5B%27NSGoogle%27%2C%271773179736015%27%5D%5D; ph_phc_tGCcl9SINhy3N0zy98fdlWrc1ppQ67KJ8pZMzVZOECH_posthog=%7B%22distinct_id%22%3A%22amzn1.account.ocid.A314OZCIOAXLY7%22%2C%22%24sesid%22%3A%5B1773427542142%2C%22019ce884-a746-7034-9ead-965e0cde8adf%22%2C1773427533638%5D%2C%22%24epp%22%3Atrue%7D; lc-acbuk=en_GB; i18n-prefs=GBP; sso-state-acbuk=Xdsso|ZQHE2QRZQK6ucYXQ6xkLLdUiCchBYpWfJ-_0dn3aw_jCrPJEtD2j3BZBx7HR7bBPj0tgpYF2JVqYom1UiJsPkPk7JUoy5cZzabbCsFzbL0LcHmwO; at-acbuk=Atza|gQDcDeVJAwEBAvVZew4tIHFYT9H3sh-QgSAfau3-3QO9w0B-M253sVN8zQvVjxXJ0SKX8tongVHkwvQN4TDVUrtvChX-L7_hEYkhe5WIYFQt18M-FgpL8Lf7KOw9kKGKixbjfikrxqtAiWUHEVIoBg4Em3H1L1ZkXo4DmmF5llnzIGxRGoUZx1w2SNS8oP-htEXdQTGI-epBm-ozUoJEZ6j1vwMl04P1MOSMsn8T7hezWelXEcdx6m-Or0lCq2Xx1_YaieJr9ct0Gcjtlu08uyvjgNZbCR0u2Me22AERiTd97RZ2f15sxj0EcKGrMpjeDdJH5_S-h2TbHVwFRpBNtf-hv_1CIf2nDEDMO5Ie6_H5e7lvQn-WdtIQ7tq5kIXDVzfjJ4fwhj1iiWICBhWFp8_GwBCEh3qScA254pVe4-ldiQEMUJRyb5rw; sess-at-acbuk=DLUYo3CYdKscZXODu09t9OmdKcHkVhUSqkXsmabJtzA=; sst-acbuk=Sst1|PQIKzJ8kDe4PiRUnljBWrQXlCRm4St4__hjSfqQ9StWIb1k2mv1Mk-P3rplSyxR9cpzr6eEIVduhFsKXU8C-QzWGjfWV7KVZS6D71rtTKkp-4-5cWU8_cG45HFwZcrMH7d24iIWicWsL5DJVEKhpzi13OK-XycQkE0o7n8TVjDWquNu6xLDGDGmpbEslZyXwEPbh44ykxEFI6Ek7nk4pt4WUV2XygTpvPLBw5jdrgXGocXBh2AKd2Tjg73Dl1-pq5NFueKQFQyDYI58uSSiBSKXD3lUJFvq4Hqx_mIUGwUYq-Jg; session-id-time=2082787201l; session-token="WJj4L59M3z73q73kP5qN5itWtt+co2HEzbdtMysnZ4tu489uIGTx2NFrKA6jzpYRBus8NEZTWIlYZRXRYjLMHwOeYOfcbh9tTT/+W/zKNn1gBEN6D8MkCGaG34dagJN7zZKTE1E/rEBehuKyeLn3S5S2HE3xtJpZLcDDx0EAgkG4IkuGklUTXuYYJ1WMMJq6onYXqgng5rci90j05bpxKPCmAa91rgGDmQddd6+WYfNVSH/Cck/B4XLM5YA3p+af4DutDjTx34c="; x-acbuk="4j1wrRMt0esa9BSi9mDIf1ghFIqo7nwvwEb4j9zIbpQjclBHXu2W05Y@Ax91YiYf"; csm-hit=s-HC27CN890F3P0DWZNVZ4|1773474239491; rxc=ALZK+9oxAL3T6XP6DTg' \
+  -H 'device-memory: 8' \
+  -H 'dnt: 1' \
+  -H 'downlink: 10' \
+  -H 'dpr: 2' \
+  -H 'ect: 4g' \
+  -H 'origin: https://www.amazon.co.uk' \
+  -H 'priority: u=1, i' \
+  -H 'referer: https://www.amazon.co.uk/s?i=baby&rh=n%3A59624031%2Cn%3A364061031%2Cp_36%3A-25000%2Cp_6%3AA3P5ROKL5A1OLE&dc&ds=v1%3Adl38L30x5gjYWPWdgwRC%2BiWTVhdmusvLgWH%2BR7KSatM&qid=1773474192&rnid=59624031&ref=sr_nr_n_2' \
+  -H 'rtt: 50' \
+  -H 'sec-ch-device-memory: 8' \
+  -H 'sec-ch-dpr: 2' \
+  -H 'sec-ch-ua: "Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"' \
+  -H 'sec-ch-ua-full-version-list: "Not:A-Brand";v="99.0.0.0", "Google Chrome";v="145.0.7632.162", "Chromium";v="145.0.7632.162"' \
+  -H 'sec-ch-ua-mobile: ?1' \
+  -H 'sec-ch-ua-platform: "Android"' \
+  -H 'sec-ch-ua-platform-version: "6.0"' \
+  -H 'sec-ch-viewport-width: 718' \
+  -H 'sec-fetch-dest: empty' \
+  -H 'sec-fetch-mode: cors' \
+  -H 'sec-fetch-site: same-origin' \
+  -H 'user-agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.36' \
+  -H 'viewport-width: 718' \
+  -H 'x-amazon-rush-fingerprints: AmazonRushAssetLoader:1202F8AA9B9E3A62A246BF3FA42812770110C222|AmazonRushFramework:621B9D06699A859AE9596BD416D32E027F5D6887|AmazonRushRouter:7F46928D7BB05F83EBBEE2D03631C5A4421B06E7' \
+  -H 'x-amazon-s-fallback-url: https://www.amazon.co.uk/s?dc&i=toys&page=2&qid=1773474238&ref=is_ps_1&rh=n%3A59624031%2Cn%3A364061031%2Cp_36%3A-25000%2Cp_6%3AA3P5ROKL5A1OLE&rnid=59624031&xpid=gpKYFgO-T1KBv' \
+  -H 'x-amazon-s-mismatch-behavior: FALLBACK' \
+  -H 'x-amazon-s-swrs-version: 1CD899FADDFF7D64D5E5D106DA0D6E7A,D41D8CD98F00B204E9800998ECF8427E' \
+  -H 'x-requested-with: XMLHttpRequest' \
+  --data-raw '{"progressiveScroll":true,"wIndexMainSlot":29,"customer-action":"query"}'
+
+#carriers and accessories
+curl 'https://www.amazon.co.uk/s/query?c=ts&dc&i=baby&k=Baby%20%26%20Toddler%20Carriers%20%26%20Accessories&page=2&qid=1773474277&ref=is_ps_1&rh=n%3A59624031%2Cn%3A60538031%2Cp_36%3A-25000%2Cp_6%3AA3P5ROKL5A1OLE&ts_id=60538031&xpid=3vl6YceKG0z2L' \
+  -H 'accept: text/html,image/webp,*/*' \
+  -H 'accept-language: en-GB,en-US;q=0.9,en;q=0.8' \
+  -H 'content-type: application/json' \
+  -b 'av-timezone=Europe/London; sid="uxeajlJbiebjr+kwwSs9gw==|zAcHRy8SEYThjDMY7l9mJafNPwUBJLltSc0yZNqH4zE="; session-id=258-9999214-2659016; ubid-acbuk=258-6683563-7382531; x-amz-captcha-1=1771167815011582; x-amz-captcha-2=4pFJZyXlarlm3rUTTNCJrw==; adobeujs-optin=%7B%22aam%22%3Atrue%2C%22adcloud%22%3Atrue%2C%22aa%22%3Atrue%2C%22campaign%22%3Afalse%2C%22ecid%22%3Atrue%2C%22livefyre%22%3Afalse%2C%22target%22%3Atrue%2C%22mediaaa%22%3Afalse%7D; AMCV_5E35755F5B7C1B910A495C46%40AdobeOrg=179643557%7CMCIDTS%7C20504%7CMCMID%7C46843396787015343481708535304622141378%7CMCAAMLH-1772126769%7C6%7CMCAAMB-1772126769%7CRKhpRz8krg2tLO6pguXWp5olkAcUniQYPHaMWWgdJ3xzPWQmdj0y%7CMCOPTOUT-1771529169s%7CNONE%7CvVersion%7C5.5.0; adcloud={%22_les_v%22:%22y%2Camazon.co.uk%2C1771523769%22}; mbox=session#07e60fd7741241019427d4a44abf399c#1771523831|PC#07e60fd7741241019427d4a44abf399c.37_0#1834766771; rx=AQCkCqiajoZLHW0hMKCb0OLopag=@Ac2brGk=; cwr_u=811c58e4-3941-431c-b7bf-a879cfcc17cc; ttc=1773090221234; AMCV_A7493BC75245ACD20A490D4D%40AdobeOrg=1585540135%7CMCIDTS%7C20522%7CMCMID%7C54414993268015296872104279568591001625%7CMCAAMLH-1773784448%7C6%7CMCAAMB-1773784448%7CRKhpRz8krg2tLO6pguXWp5olkAcUniQYPHaMWWgdJ3xzPWQmdj0y%7CMCOPTOUT-1773186848s%7CNONE%7CMCAID%7CNONE%7CvVersion%7C4.4.0; s_ev15=%5B%5B%27NSGoogle%27%2C%271773179736015%27%5D%5D; ph_phc_tGCcl9SINhy3N0zy98fdlWrc1ppQ67KJ8pZMzVZOECH_posthog=%7B%22distinct_id%22%3A%22amzn1.account.ocid.A314OZCIOAXLY7%22%2C%22%24sesid%22%3A%5B1773427542142%2C%22019ce884-a746-7034-9ead-965e0cde8adf%22%2C1773427533638%5D%2C%22%24epp%22%3Atrue%7D; lc-acbuk=en_GB; i18n-prefs=GBP; sso-state-acbuk=Xdsso|ZQHE2QRZQK6ucYXQ6xkLLdUiCchBYpWfJ-_0dn3aw_jCrPJEtD2j3BZBx7HR7bBPj0tgpYF2JVqYom1UiJsPkPk7JUoy5cZzabbCsFzbL0LcHmwO; at-acbuk=Atza|gQDcDeVJAwEBAvVZew4tIHFYT9H3sh-QgSAfau3-3QO9w0B-M253sVN8zQvVjxXJ0SKX8tongVHkwvQN4TDVUrtvChX-L7_hEYkhe5WIYFQt18M-FgpL8Lf7KOw9kKGKixbjfikrxqtAiWUHEVIoBg4Em3H1L1ZkXo4DmmF5llnzIGxRGoUZx1w2SNS8oP-htEXdQTGI-epBm-ozUoJEZ6j1vwMl04P1MOSMsn8T7hezWelXEcdx6m-Or0lCq2Xx1_YaieJr9ct0Gcjtlu08uyvjgNZbCR0u2Me22AERiTd97RZ2f15sxj0EcKGrMpjeDdJH5_S-h2TbHVwFRpBNtf-hv_1CIf2nDEDMO5Ie6_H5e7lvQn-WdtIQ7tq5kIXDVzfjJ4fwhj1iiWICBhWFp8_GwBCEh3qScA254pVe4-ldiQEMUJRyb5rw; sess-at-acbuk=DLUYo3CYdKscZXODu09t9OmdKcHkVhUSqkXsmabJtzA=; sst-acbuk=Sst1|PQIKzJ8kDe4PiRUnljBWrQXlCRm4St4__hjSfqQ9StWIb1k2mv1Mk-P3rplSyxR9cpzr6eEIVduhFsKXU8C-QzWGjfWV7KVZS6D71rtTKkp-4-5cWU8_cG45HFwZcrMH7d24iIWicWsL5DJVEKhpzi13OK-XycQkE0o7n8TVjDWquNu6xLDGDGmpbEslZyXwEPbh44ykxEFI6Ek7nk4pt4WUV2XygTpvPLBw5jdrgXGocXBh2AKd2Tjg73Dl1-pq5NFueKQFQyDYI58uSSiBSKXD3lUJFvq4Hqx_mIUGwUYq-Jg; session-id-time=2082787201l; session-token="WJj4L59M3z73q73kP5qN5itWtt+co2HEzbdtMysnZ4tu489uIGTx2NFrKA6jzpYRBus8NEZTWIlYZRXRYjLMHwOeYOfcbh9tTT/+W/zKNn1gBEN6D8MkCGaG34dagJN7zZKTE1E/rEBehuKyeLn3S5S2HE3xtJpZLcDDx0EAgkG4IkuGklUTXuYYJ1WMMJq6onYXqgng5rci90j05bpxKPCmAa91rgGDmQddd6+WYfNVSH/Cck/B4XLM5YA3p+af4DutDjTx34c="; x-acbuk="4j1wrRMt0esa9BSi9mDIf1ghFIqo7nwvwEb4j9zIbpQjclBHXu2W05Y@Ax91YiYf"; rxc=AHUAebykRSVXPnuJ0Ss; csm-hit=s-K56SS2KCSR0W70HP5TBB|1773474279194' \
+  -H 'device-memory: 8' \
+  -H 'dnt: 1' \
+  -H 'downlink: 10' \
+  -H 'dpr: 2' \
+  -H 'ect: 4g' \
+  -H 'origin: https://www.amazon.co.uk' \
+  -H 'priority: u=1, i' \
+  -H 'referer: https://www.amazon.co.uk/s?keywords=Baby+%26+Toddler+Carriers+%26+Accessories&rh=n%3A59624031%2Cn%3A60538031%2Cp_36%3A-25000%2Cp_6%3AA3P5ROKL5A1OLE&dc&c=ts&ts_id=60538031&ref=sr_nr_n_6' \
+  -H 'rtt: 50' \
+  -H 'sec-ch-device-memory: 8' \
+  -H 'sec-ch-dpr: 2' \
+  -H 'sec-ch-ua: "Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"' \
+  -H 'sec-ch-ua-full-version-list: "Not:A-Brand";v="99.0.0.0", "Google Chrome";v="145.0.7632.162", "Chromium";v="145.0.7632.162"' \
+  -H 'sec-ch-ua-mobile: ?1' \
+  -H 'sec-ch-ua-platform: "Android"' \
+  -H 'sec-ch-ua-platform-version: "6.0"' \
+  -H 'sec-ch-viewport-width: 718' \
+  -H 'sec-fetch-dest: empty' \
+  -H 'sec-fetch-mode: cors' \
+  -H 'sec-fetch-site: same-origin' \
+  -H 'user-agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.36' \
+  -H 'viewport-width: 718' \
+  -H 'x-amazon-rush-fingerprints: AmazonRushAssetLoader:1202F8AA9B9E3A62A246BF3FA42812770110C222|AmazonRushFramework:621B9D06699A859AE9596BD416D32E027F5D6887|AmazonRushRouter:7F46928D7BB05F83EBBEE2D03631C5A4421B06E7' \
+  -H 'x-amazon-s-fallback-url: https://www.amazon.co.uk/s?c=ts&dc&i=baby&k=Baby%20%26%20Toddler%20Carriers%20%26%20Accessories&page=2&qid=1773474277&ref=is_ps_1&rh=n%3A59624031%2Cn%3A60538031%2Cp_36%3A-25000%2Cp_6%3AA3P5ROKL5A1OLE&ts_id=60538031&xpid=3vl6YceKG0z2L' \
+  -H 'x-amazon-s-mismatch-behavior: FALLBACK' \
+  -H 'x-amazon-s-swrs-version: 1CD899FADDFF7D64D5E5D106DA0D6E7A,D41D8CD98F00B204E9800998ECF8427E' \
+  -H 'x-requested-with: XMLHttpRequest' \
+  --data-raw '{"progressiveScroll":true,"wIndexMainSlot":35,"customer-action":"query"}'
+
+#health and baby care
+curl 'https://www.amazon.co.uk/s/query?dc&i=baby&page=2&qid=1773474307&ref=is_ps_1&rh=n%3A59624031%2Cn%3A60042031%2Cp_36%3A-25000%2Cp_6%3AA3P5ROKL5A1OLE&rnid=59624031&xpid=7kC0PFq616o1-' \
+  -H 'accept: text/html,image/webp,*/*' \
+  -H 'accept-language: en-GB,en-US;q=0.9,en;q=0.8' \
+  -H 'content-type: application/json' \
+  -b 'av-timezone=Europe/London; sid="uxeajlJbiebjr+kwwSs9gw==|zAcHRy8SEYThjDMY7l9mJafNPwUBJLltSc0yZNqH4zE="; session-id=258-9999214-2659016; ubid-acbuk=258-6683563-7382531; x-amz-captcha-1=1771167815011582; x-amz-captcha-2=4pFJZyXlarlm3rUTTNCJrw==; adobeujs-optin=%7B%22aam%22%3Atrue%2C%22adcloud%22%3Atrue%2C%22aa%22%3Atrue%2C%22campaign%22%3Afalse%2C%22ecid%22%3Atrue%2C%22livefyre%22%3Afalse%2C%22target%22%3Atrue%2C%22mediaaa%22%3Afalse%7D; AMCV_5E35755F5B7C1B910A495C46%40AdobeOrg=179643557%7CMCIDTS%7C20504%7CMCMID%7C46843396787015343481708535304622141378%7CMCAAMLH-1772126769%7C6%7CMCAAMB-1772126769%7CRKhpRz8krg2tLO6pguXWp5olkAcUniQYPHaMWWgdJ3xzPWQmdj0y%7CMCOPTOUT-1771529169s%7CNONE%7CvVersion%7C5.5.0; adcloud={%22_les_v%22:%22y%2Camazon.co.uk%2C1771523769%22}; mbox=session#07e60fd7741241019427d4a44abf399c#1771523831|PC#07e60fd7741241019427d4a44abf399c.37_0#1834766771; rx=AQCkCqiajoZLHW0hMKCb0OLopag=@Ac2brGk=; cwr_u=811c58e4-3941-431c-b7bf-a879cfcc17cc; ttc=1773090221234; AMCV_A7493BC75245ACD20A490D4D%40AdobeOrg=1585540135%7CMCIDTS%7C20522%7CMCMID%7C54414993268015296872104279568591001625%7CMCAAMLH-1773784448%7C6%7CMCAAMB-1773784448%7CRKhpRz8krg2tLO6pguXWp5olkAcUniQYPHaMWWgdJ3xzPWQmdj0y%7CMCOPTOUT-1773186848s%7CNONE%7CMCAID%7CNONE%7CvVersion%7C4.4.0; s_ev15=%5B%5B%27NSGoogle%27%2C%271773179736015%27%5D%5D; ph_phc_tGCcl9SINhy3N0zy98fdlWrc1ppQ67KJ8pZMzVZOECH_posthog=%7B%22distinct_id%22%3A%22amzn1.account.ocid.A314OZCIOAXLY7%22%2C%22%24sesid%22%3A%5B1773427542142%2C%22019ce884-a746-7034-9ead-965e0cde8adf%22%2C1773427533638%5D%2C%22%24epp%22%3Atrue%7D; lc-acbuk=en_GB; i18n-prefs=GBP; sso-state-acbuk=Xdsso|ZQHE2QRZQK6ucYXQ6xkLLdUiCchBYpWfJ-_0dn3aw_jCrPJEtD2j3BZBx7HR7bBPj0tgpYF2JVqYom1UiJsPkPk7JUoy5cZzabbCsFzbL0LcHmwO; at-acbuk=Atza|gQDcDeVJAwEBAvVZew4tIHFYT9H3sh-QgSAfau3-3QO9w0B-M253sVN8zQvVjxXJ0SKX8tongVHkwvQN4TDVUrtvChX-L7_hEYkhe5WIYFQt18M-FgpL8Lf7KOw9kKGKixbjfikrxqtAiWUHEVIoBg4Em3H1L1ZkXo4DmmF5llnzIGxRGoUZx1w2SNS8oP-htEXdQTGI-epBm-ozUoJEZ6j1vwMl04P1MOSMsn8T7hezWelXEcdx6m-Or0lCq2Xx1_YaieJr9ct0Gcjtlu08uyvjgNZbCR0u2Me22AERiTd97RZ2f15sxj0EcKGrMpjeDdJH5_S-h2TbHVwFRpBNtf-hv_1CIf2nDEDMO5Ie6_H5e7lvQn-WdtIQ7tq5kIXDVzfjJ4fwhj1iiWICBhWFp8_GwBCEh3qScA254pVe4-ldiQEMUJRyb5rw; sess-at-acbuk=DLUYo3CYdKscZXODu09t9OmdKcHkVhUSqkXsmabJtzA=; sst-acbuk=Sst1|PQIKzJ8kDe4PiRUnljBWrQXlCRm4St4__hjSfqQ9StWIb1k2mv1Mk-P3rplSyxR9cpzr6eEIVduhFsKXU8C-QzWGjfWV7KVZS6D71rtTKkp-4-5cWU8_cG45HFwZcrMH7d24iIWicWsL5DJVEKhpzi13OK-XycQkE0o7n8TVjDWquNu6xLDGDGmpbEslZyXwEPbh44ykxEFI6Ek7nk4pt4WUV2XygTpvPLBw5jdrgXGocXBh2AKd2Tjg73Dl1-pq5NFueKQFQyDYI58uSSiBSKXD3lUJFvq4Hqx_mIUGwUYq-Jg; session-id-time=2082787201l; session-token="WJj4L59M3z73q73kP5qN5itWtt+co2HEzbdtMysnZ4tu489uIGTx2NFrKA6jzpYRBus8NEZTWIlYZRXRYjLMHwOeYOfcbh9tTT/+W/zKNn1gBEN6D8MkCGaG34dagJN7zZKTE1E/rEBehuKyeLn3S5S2HE3xtJpZLcDDx0EAgkG4IkuGklUTXuYYJ1WMMJq6onYXqgng5rci90j05bpxKPCmAa91rgGDmQddd6+WYfNVSH/Cck/B4XLM5YA3p+af4DutDjTx34c="; x-acbuk="4j1wrRMt0esa9BSi9mDIf1ghFIqo7nwvwEb4j9zIbpQjclBHXu2W05Y@Ax91YiYf"; rxc=AHUAebxCRiVXPnuJgCs; csm-hit=s-ATVKDNXQWG3S1ZMACGHF|1773474308439' \
+  -H 'device-memory: 8' \
+  -H 'dnt: 1' \
+  -H 'downlink: 10' \
+  -H 'dpr: 2' \
+  -H 'ect: 4g' \
+  -H 'origin: https://www.amazon.co.uk' \
+  -H 'priority: u=1, i' \
+  -H 'referer: https://www.amazon.co.uk/s?i=baby&rh=n%3A59624031%2Cn%3A60042031%2Cp_36%3A-25000%2Cp_6%3AA3P5ROKL5A1OLE&dc&ds=v1%3AVfMVoJTmpa9KrSulbS6kZY88o5AqGoRbs0%2BhUD3ZgU8&qid=1773474192&rnid=59624031&ref=sr_nr_n_8' \
+  -H 'rtt: 50' \
+  -H 'sec-ch-device-memory: 8' \
+  -H 'sec-ch-dpr: 2' \
+  -H 'sec-ch-ua: "Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"' \
+  -H 'sec-ch-ua-full-version-list: "Not:A-Brand";v="99.0.0.0", "Google Chrome";v="145.0.7632.162", "Chromium";v="145.0.7632.162"' \
+  -H 'sec-ch-ua-mobile: ?1' \
+  -H 'sec-ch-ua-platform: "Android"' \
+  -H 'sec-ch-ua-platform-version: "6.0"' \
+  -H 'sec-ch-viewport-width: 718' \
+  -H 'sec-fetch-dest: empty' \
+  -H 'sec-fetch-mode: cors' \
+  -H 'sec-fetch-site: same-origin' \
+  -H 'user-agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.36' \
+  -H 'viewport-width: 718' \
+  -H 'x-amazon-rush-fingerprints: AmazonRushAssetLoader:1202F8AA9B9E3A62A246BF3FA42812770110C222|AmazonRushFramework:621B9D06699A859AE9596BD416D32E027F5D6887|AmazonRushRouter:7F46928D7BB05F83EBBEE2D03631C5A4421B06E7' \
+  -H 'x-amazon-s-fallback-url: https://www.amazon.co.uk/s?dc&i=baby&page=2&qid=1773474307&ref=is_ps_1&rh=n%3A59624031%2Cn%3A60042031%2Cp_36%3A-25000%2Cp_6%3AA3P5ROKL5A1OLE&rnid=59624031&xpid=7kC0PFq616o1-' \
+  -H 'x-amazon-s-mismatch-behavior: FALLBACK' \
+  -H 'x-amazon-s-swrs-version: 1CD899FADDFF7D64D5E5D106DA0D6E7A,D41D8CD98F00B204E9800998ECF8427E' \
+  -H 'x-requested-with: XMLHttpRequest' \
+  --data-raw '{"progressiveScroll":true,"wIndexMainSlot":29,"customer-action":"query"}'
+
+#nappy changing
+curl 'https://www.amazon.co.uk/s/query?dc&i=baby&page=2&qid=1773474337&ref=is_ps_1&rh=n%3A59624031%2Cn%3A60224031%2Cp_36%3A-25000%2Cp_6%3AA3P5ROKL5A1OLE&rnid=59624031&xpid=EUreQdgvRCTnz' \
+  -H 'accept: text/html,image/webp,*/*' \
+  -H 'accept-language: en-GB,en-US;q=0.9,en;q=0.8' \
+  -H 'content-type: application/json' \
+  -b 'av-timezone=Europe/London; sid="uxeajlJbiebjr+kwwSs9gw==|zAcHRy8SEYThjDMY7l9mJafNPwUBJLltSc0yZNqH4zE="; session-id=258-9999214-2659016; ubid-acbuk=258-6683563-7382531; x-amz-captcha-1=1771167815011582; x-amz-captcha-2=4pFJZyXlarlm3rUTTNCJrw==; adobeujs-optin=%7B%22aam%22%3Atrue%2C%22adcloud%22%3Atrue%2C%22aa%22%3Atrue%2C%22campaign%22%3Afalse%2C%22ecid%22%3Atrue%2C%22livefyre%22%3Afalse%2C%22target%22%3Atrue%2C%22mediaaa%22%3Afalse%7D; AMCV_5E35755F5B7C1B910A495C46%40AdobeOrg=179643557%7CMCIDTS%7C20504%7CMCMID%7C46843396787015343481708535304622141378%7CMCAAMLH-1772126769%7C6%7CMCAAMB-1772126769%7CRKhpRz8krg2tLO6pguXWp5olkAcUniQYPHaMWWgdJ3xzPWQmdj0y%7CMCOPTOUT-1771529169s%7CNONE%7CvVersion%7C5.5.0; adcloud={%22_les_v%22:%22y%2Camazon.co.uk%2C1771523769%22}; mbox=session#07e60fd7741241019427d4a44abf399c#1771523831|PC#07e60fd7741241019427d4a44abf399c.37_0#1834766771; rx=AQCkCqiajoZLHW0hMKCb0OLopag=@Ac2brGk=; cwr_u=811c58e4-3941-431c-b7bf-a879cfcc17cc; ttc=1773090221234; AMCV_A7493BC75245ACD20A490D4D%40AdobeOrg=1585540135%7CMCIDTS%7C20522%7CMCMID%7C54414993268015296872104279568591001625%7CMCAAMLH-1773784448%7C6%7CMCAAMB-1773784448%7CRKhpRz8krg2tLO6pguXWp5olkAcUniQYPHaMWWgdJ3xzPWQmdj0y%7CMCOPTOUT-1773186848s%7CNONE%7CMCAID%7CNONE%7CvVersion%7C4.4.0; s_ev15=%5B%5B%27NSGoogle%27%2C%271773179736015%27%5D%5D; ph_phc_tGCcl9SINhy3N0zy98fdlWrc1ppQ67KJ8pZMzVZOECH_posthog=%7B%22distinct_id%22%3A%22amzn1.account.ocid.A314OZCIOAXLY7%22%2C%22%24sesid%22%3A%5B1773427542142%2C%22019ce884-a746-7034-9ead-965e0cde8adf%22%2C1773427533638%5D%2C%22%24epp%22%3Atrue%7D; lc-acbuk=en_GB; i18n-prefs=GBP; sso-state-acbuk=Xdsso|ZQHE2QRZQK6ucYXQ6xkLLdUiCchBYpWfJ-_0dn3aw_jCrPJEtD2j3BZBx7HR7bBPj0tgpYF2JVqYom1UiJsPkPk7JUoy5cZzabbCsFzbL0LcHmwO; at-acbuk=Atza|gQDcDeVJAwEBAvVZew4tIHFYT9H3sh-QgSAfau3-3QO9w0B-M253sVN8zQvVjxXJ0SKX8tongVHkwvQN4TDVUrtvChX-L7_hEYkhe5WIYFQt18M-FgpL8Lf7KOw9kKGKixbjfikrxqtAiWUHEVIoBg4Em3H1L1ZkXo4DmmF5llnzIGxRGoUZx1w2SNS8oP-htEXdQTGI-epBm-ozUoJEZ6j1vwMl04P1MOSMsn8T7hezWelXEcdx6m-Or0lCq2Xx1_YaieJr9ct0Gcjtlu08uyvjgNZbCR0u2Me22AERiTd97RZ2f15sxj0EcKGrMpjeDdJH5_S-h2TbHVwFRpBNtf-hv_1CIf2nDEDMO5Ie6_H5e7lvQn-WdtIQ7tq5kIXDVzfjJ4fwhj1iiWICBhWFp8_GwBCEh3qScA254pVe4-ldiQEMUJRyb5rw; sess-at-acbuk=DLUYo3CYdKscZXODu09t9OmdKcHkVhUSqkXsmabJtzA=; sst-acbuk=Sst1|PQIKzJ8kDe4PiRUnljBWrQXlCRm4St4__hjSfqQ9StWIb1k2mv1Mk-P3rplSyxR9cpzr6eEIVduhFsKXU8C-QzWGjfWV7KVZS6D71rtTKkp-4-5cWU8_cG45HFwZcrMH7d24iIWicWsL5DJVEKhpzi13OK-XycQkE0o7n8TVjDWquNu6xLDGDGmpbEslZyXwEPbh44ykxEFI6Ek7nk4pt4WUV2XygTpvPLBw5jdrgXGocXBh2AKd2Tjg73Dl1-pq5NFueKQFQyDYI58uSSiBSKXD3lUJFvq4Hqx_mIUGwUYq-Jg; session-id-time=2082787201l; session-token="WJj4L59M3z73q73kP5qN5itWtt+co2HEzbdtMysnZ4tu489uIGTx2NFrKA6jzpYRBus8NEZTWIlYZRXRYjLMHwOeYOfcbh9tTT/+W/zKNn1gBEN6D8MkCGaG34dagJN7zZKTE1E/rEBehuKyeLn3S5S2HE3xtJpZLcDDx0EAgkG4IkuGklUTXuYYJ1WMMJq6onYXqgng5rci90j05bpxKPCmAa91rgGDmQddd6+WYfNVSH/Cck/B4XLM5YA3p+af4DutDjTx34c="; x-acbuk="4j1wrRMt0esa9BSi9mDIf1ghFIqo7nwvwEb4j9zIbpQjclBHXu2W05Y@Ax91YiYf"; rxc=AHUAebxeRiVXPnuJ0Cs; csm-hit=s-ER6CSXE73GVSPR1QH07A|1773474338701' \
+  -H 'device-memory: 8' \
+  -H 'dnt: 1' \
+  -H 'downlink: 10' \
+  -H 'dpr: 2' \
+  -H 'ect: 4g' \
+  -H 'origin: https://www.amazon.co.uk' \
+  -H 'priority: u=1, i' \
+  -H 'referer: https://www.amazon.co.uk/s?i=baby&rh=n%3A59624031%2Cn%3A60224031%2Cp_36%3A-25000%2Cp_6%3AA3P5ROKL5A1OLE&dc&ds=v1%3ALXmro5UQSleqDYU1Ss9FS99oevMbjIM39OvF9b%2FAVlM&qid=1773474192&rnid=59624031&ref=sr_nr_n_10' \
+  -H 'rtt: 50' \
+  -H 'sec-ch-device-memory: 8' \
+  -H 'sec-ch-dpr: 2' \
+  -H 'sec-ch-ua: "Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"' \
+  -H 'sec-ch-ua-full-version-list: "Not:A-Brand";v="99.0.0.0", "Google Chrome";v="145.0.7632.162", "Chromium";v="145.0.7632.162"' \
+  -H 'sec-ch-ua-mobile: ?1' \
+  -H 'sec-ch-ua-platform: "Android"' \
+  -H 'sec-ch-ua-platform-version: "6.0"' \
+  -H 'sec-ch-viewport-width: 718' \
+  -H 'sec-fetch-dest: empty' \
+  -H 'sec-fetch-mode: cors' \
+  -H 'sec-fetch-site: same-origin' \
+  -H 'user-agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.36' \
+  -H 'viewport-width: 718' \
+  -H 'x-amazon-rush-fingerprints: AmazonRushAssetLoader:1202F8AA9B9E3A62A246BF3FA42812770110C222|AmazonRushFramework:621B9D06699A859AE9596BD416D32E027F5D6887|AmazonRushRouter:7F46928D7BB05F83EBBEE2D03631C5A4421B06E7' \
+  -H 'x-amazon-s-fallback-url: https://www.amazon.co.uk/s?dc&i=baby&page=2&qid=17nursery3474337&ref=is_ps_1&rh=n%3A59624031%2Cn%3A60224031%2Cp_36%3A-25000%2Cp_6%3AA3P5ROKL5A1OLE&rnid=59624031&xpid=EUreQdgvRCTnz' \
+  -H 'x-amazon-s-mismatch-behavior: FALLBACK' \
+  -H 'x-amazon-s-swrs-version: 1CD899FADDFF7D64D5E5D106DA0D6E7A,D41D8CD98F00B204E9800998ECF8427E' \
+  -H 'x-requested-with: XMLHttpRequest' \
+  --data-raw '{"progressiveScroll":true,"wIndexMainSlot":29,"customer-action":"query"}'
+
+#nursery
+curl 'https://www.amazon.co.uk/s/query?dc&i=baby&page=2&qid=1773474364&ref=is_ps_1&rh=n%3A59624031%2Cn%3A1902084031%2Cp_36%3A-25000%2Cp_6%3AA3P5ROKL5A1OLE&rnid=59624031&xpid=mCAtyExougiVt' \
+  -H 'accept: text/html,image/webp,*/*' \
+  -H 'accept-language: en-GB,en-US;q=0.9,en;q=0.8' \
+  -H 'content-type: application/json' \
+  -b 'av-timezone=Europe/London; sid="uxeajlJbiebjr+kwwSs9gw==|zAcHRy8SEYThjDMY7l9mJafNPwUBJLltSc0yZNqH4zE="; session-id=258-9999214-2659016; ubid-acbuk=258-6683563-7382531; x-amz-captcha-1=1771167815011582; x-amz-captcha-2=4pFJZyXlarlm3rUTTNCJrw==; adobeujs-optin=%7B%22aam%22%3Atrue%2C%22adcloud%22%3Atrue%2C%22aa%22%3Atrue%2C%22campaign%22%3Afalse%2C%22ecid%22%3Atrue%2C%22livefyre%22%3Afalse%2C%22target%22%3Atrue%2C%22mediaaa%22%3Afalse%7D; AMCV_5E35755F5B7C1B910A495C46%40AdobeOrg=179643557%7CMCIDTS%7C20504%7CMCMID%7C46843396787015343481708535304622141378%7CMCAAMLH-1772126769%7C6%7CMCAAMB-1772126769%7CRKhpRz8krg2tLO6pguXWp5olkAcUniQYPHaMWWgdJ3xzPWQmdj0y%7CMCOPTOUT-1771529169s%7CNONE%7CvVersion%7C5.5.0; adcloud={%22_les_v%22:%22y%2Camazon.co.uk%2C1771523769%22}; mbox=session#07e60fd7741241019427d4a44abf399c#1771523831|PC#07e60fd7741241019427d4a44abf399c.37_0#1834766771; rx=AQCkCqiajoZLHW0hMKCb0OLopag=@Ac2brGk=; cwr_u=811c58e4-3941-431c-b7bf-a879cfcc17cc; ttc=1773090221234; AMCV_A7493BC75245ACD20A490D4D%40AdobeOrg=1585540135%7CMCIDTS%7C20522%7CMCMID%7C54414993268015296872104279568591001625%7CMCAAMLH-1773784448%7C6%7CMCAAMB-1773784448%7CRKhpRz8krg2tLO6pguXWp5olkAcUniQYPHaMWWgdJ3xzPWQmdj0y%7CMCOPTOUT-1773186848s%7CNONE%7CMCAID%7CNONE%7CvVersion%7C4.4.0; s_ev15=%5B%5B%27NSGoogle%27%2C%271773179736015%27%5D%5D; ph_phc_tGCcl9SINhy3N0zy98fdlWrc1ppQ67KJ8pZMzVZOECH_posthog=%7B%22distinct_id%22%3A%22amzn1.account.ocid.A314OZCIOAXLY7%22%2C%22%24sesid%22%3A%5B1773427542142%2C%22019ce884-a746-7034-9ead-965e0cde8adf%22%2C1773427533638%5D%2C%22%24epp%22%3Atrue%7D; lc-acbuk=en_GB; i18n-prefs=GBP; sso-state-acbuk=Xdsso|ZQHE2QRZQK6ucYXQ6xkLLdUiCchBYpWfJ-_0dn3aw_jCrPJEtD2j3BZBx7HR7bBPj0tgpYF2JVqYom1UiJsPkPk7JUoy5cZzabbCsFzbL0LcHmwO; at-acbuk=Atza|gQDcDeVJAwEBAvVZew4tIHFYT9H3sh-QgSAfau3-3QO9w0B-M253sVN8zQvVjxXJ0SKX8tongVHkwvQN4TDVUrtvChX-L7_hEYkhe5WIYFQt18M-FgpL8Lf7KOw9kKGKixbjfikrxqtAiWUHEVIoBg4Em3H1L1ZkXo4DmmF5llnzIGxRGoUZx1w2SNS8oP-htEXdQTGI-epBm-ozUoJEZ6j1vwMl04P1MOSMsn8T7hezWelXEcdx6m-Or0lCq2Xx1_YaieJr9ct0Gcjtlu08uyvjgNZbCR0u2Me22AERiTd97RZ2f15sxj0EcKGrMpjeDdJH5_S-h2TbHVwFRpBNtf-hv_1CIf2nDEDMO5Ie6_H5e7lvQn-WdtIQ7tq5kIXDVzfjJ4fwhj1iiWICBhWFp8_GwBCEh3qScA254pVe4-ldiQEMUJRyb5rw; sess-at-acbuk=DLUYo3CYdKscZXODu09t9OmdKcHkVhUSqkXsmabJtzA=; sst-acbuk=Sst1|PQIKzJ8kDe4PiRUnljBWrQXlCRm4St4__hjSfqQ9StWIb1k2mv1Mk-P3rplSyxR9cpzr6eEIVduhFsKXU8C-QzWGjfWV7KVZS6D71rtTKkp-4-5cWU8_cG45HFwZcrMH7d24iIWicWsL5DJVEKhpzi13OK-XycQkE0o7n8TVjDWquNu6xLDGDGmpbEslZyXwEPbh44ykxEFI6Ek7nk4pt4WUV2XygTpvPLBw5jdrgXGocXBh2AKd2Tjg73Dl1-pq5NFueKQFQyDYI58uSSiBSKXD3lUJFvq4Hqx_mIUGwUYq-Jg; session-id-time=2082787201l; session-token="WJj4L59M3z73q73kP5qN5itWtt+co2HEzbdtMysnZ4tu489uIGTx2NFrKA6jzpYRBus8NEZTWIlYZRXRYjLMHwOeYOfcbh9tTT/+W/zKNn1gBEN6D8MkCGaG34dagJN7zZKTE1E/rEBehuKyeLn3S5S2HE3xtJpZLcDDx0EAgkG4IkuGklUTXuYYJ1WMMJq6onYXqgng5rci90j05bpxKPCmAa91rgGDmQddd6+WYfNVSH/Cck/B4XLM5YA3p+af4DutDjTx34c="; x-acbuk="4j1wrRMt0esa9BSi9mDIf1ghFIqo7nwvwEb4j9zIbpQjclBHXu2W05Y@Ax91YiYf"; rxc=AHUAebx8RiVXPnuJiSs; csm-hit=s-T5B0RXN6MV5DTWBAXKFY|1773474365627' \
+  -H 'device-memory: 8' \
+  -H 'dnt: 1' \
+  -H 'downlink: 10' \
+  -H 'dpr: 2' \
+  -H 'ect: 4g' \
+  -H 'origin: https://www.amazon.co.uk' \
+  -H 'priority: u=1, i' \
+  -H 'referer: https://www.amazon.co.uk/s?i=baby&rh=n%3A59624031%2Cn%3A1902084031%2Cp_36%3A-25000%2Cp_6%3AA3P5ROKL5A1OLE&dc&ds=v1%3AnD2b%2BTbc5BdSyQKIVqu%2F6yJ4J3OvbKIw%2FEzgdUaW4qg&qid=1773474192&rnid=59624031&ref=sr_nr_n_11' \
+  -H 'rtt: 50' \
+  -H 'sec-ch-device-memory: 8' \
+  -H 'sec-ch-dpr: 2' \
+  -H 'sec-ch-ua: "Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"' \
+  -H 'sec-ch-ua-full-version-list: "Not:A-Brand";v="99.0.0.0", "Google Chrome";v="145.0.7632.162", "Chromium";v="145.0.7632.162"' \
+  -H 'sec-ch-ua-mobile: ?1' \
+  -H 'sec-ch-ua-platform: "Android"' \
+  -H 'sec-ch-ua-platform-version: "6.0"' \
+  -H 'sec-ch-viewport-width: 718' \
+  -H 'sec-fetch-dest: empty' \
+  -H 'sec-fetch-mode: cors' \
+  -H 'sec-fetch-site: same-origin' \
+  -H 'user-agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.36' \
+  -H 'viewport-width: 718' \
+  -H 'x-amazon-rush-fingerprints: AmazonRushAssetLoader:1202F8AA9B9E3A62A246BF3FA42812770110C222|AmazonRushFramework:621B9D06699A859AE9596BD416D32E027F5D6887|AmazonRushRouter:7F46928D7BB05F83EBBEE2D03631C5A4421B06E7' \
+  -H 'x-amazon-s-fallback-url: https://www.amazon.co.uk/s?dc&i=baby&page=2&qid=1773474364&ref=is_ps_1&rh=n%3A59624031%2Cn%3A1902084031%2Cp_36%3A-25000%2Cp_6%3AA3P5ROKL5A1OLE&rnid=59624031&xpid=mCAtyExougiVt' \
+  -H 'x-amazon-s-mismatch-behavior: FALLBACK' \
+  -H 'x-amazon-s-swrs-version: 1CD899FADDFF7D64D5E5D106DA0D6E7A,D41D8CD98F00B204E9800998ECF8427E' \
+  -H 'x-requested-with: XMLHttpRequest' \
+  --data-raw '{"progressiveScroll":true,"wIndexMainSlot":29,"customer-action":"query"}'
+
+#nuersing and feeding
+curl 'https://www.amazon.co.uk/s/query?dc&i=baby&page=2&qid=1773474396&ref=is_ps_1&rh=n%3A59624031%2Cn%3A60041031%2Cp_36%3A-25000%2Cp_6%3AA3P5ROKL5A1OLE&rnid=59624031&xpid=RkdtSwvLcj3gl' \
+  -H 'accept: text/html,image/webp,*/*' \
+  -H 'accept-language: en-GB,en-US;q=0.9,en;q=0.8' \
+  -H 'content-type: application/json' \
+  -b 'av-timezone=Europe/London; sid="uxeajlJbiebjr+kwwSs9gw==|zAcHRy8SEYThjDMY7l9mJafNPwUBJLltSc0yZNqH4zE="; session-id=258-9999214-2659016; ubid-acbuk=258-6683563-7382531; x-amz-captcha-1=1771167815011582; x-amz-captcha-2=4pFJZyXlarlm3rUTTNCJrw==; adobeujs-optin=%7B%22aam%22%3Atrue%2C%22adcloud%22%3Atrue%2C%22aa%22%3Atrue%2C%22campaign%22%3Afalse%2C%22ecid%22%3Atrue%2C%22livefyre%22%3Afalse%2C%22target%22%3Atrue%2C%22mediaaa%22%3Afalse%7D; AMCV_5E35755F5B7C1B910A495C46%40AdobeOrg=179643557%7CMCIDTS%7C20504%7CMCMID%7C46843396787015343481708535304622141378%7CMCAAMLH-1772126769%7C6%7CMCAAMB-1772126769%7CRKhpRz8krg2tLO6pguXWp5olkAcUniQYPHaMWWgdJ3xzPWQmdj0y%7CMCOPTOUT-1771529169s%7CNONE%7CvVersion%7C5.5.0; adcloud={%22_les_v%22:%22y%2Camazon.co.uk%2C1771523769%22}; mbox=session#07e60fd7741241019427d4a44abf399c#1771523831|PC#07e60fd7741241019427d4a44abf399c.37_0#1834766771; rx=AQCkCqiajoZLHW0hMKCb0OLopag=@Ac2brGk=; cwr_u=811c58e4-3941-431c-b7bf-a879cfcc17cc; ttc=1773090221234; AMCV_A7493BC75245ACD20A490D4D%40AdobeOrg=1585540135%7CMCIDTS%7C20522%7CMCMID%7C54414993268015296872104279568591001625%7CMCAAMLH-1773784448%7C6%7CMCAAMB-1773784448%7CRKhpRz8krg2tLO6pguXWp5olkAcUniQYPHaMWWgdJ3xzPWQmdj0y%7CMCOPTOUT-1773186848s%7CNONE%7CMCAID%7CNONE%7CvVersion%7C4.4.0; s_ev15=%5B%5B%27NSGoogle%27%2C%271773179736015%27%5D%5D; ph_phc_tGCcl9SINhy3N0zy98fdlWrc1ppQ67KJ8pZMzVZOECH_posthog=%7B%22distinct_id%22%3A%22amzn1.account.ocid.A314OZCIOAXLY7%22%2C%22%24sesid%22%3A%5B1773427542142%2C%22019ce884-a746-7034-9ead-965e0cde8adf%22%2C1773427533638%5D%2C%22%24epp%22%3Atrue%7D; lc-acbuk=en_GB; i18n-prefs=GBP; sso-state-acbuk=Xdsso|ZQHE2QRZQK6ucYXQ6xkLLdUiCchBYpWfJ-_0dn3aw_jCrPJEtD2j3BZBx7HR7bBPj0tgpYF2JVqYom1UiJsPkPk7JUoy5cZzabbCsFzbL0LcHmwO; at-acbuk=Atza|gQDcDeVJAwEBAvVZew4tIHFYT9H3sh-QgSAfau3-3QO9w0B-M253sVN8zQvVjxXJ0SKX8tongVHkwvQN4TDVUrtvChX-L7_hEYkhe5WIYFQt18M-FgpL8Lf7KOw9kKGKixbjfikrxqtAiWUHEVIoBg4Em3H1L1ZkXo4DmmF5llnzIGxRGoUZx1w2SNS8oP-htEXdQTGI-epBm-ozUoJEZ6j1vwMl04P1MOSMsn8T7hezWelXEcdx6m-Or0lCq2Xx1_YaieJr9ct0Gcjtlu08uyvjgNZbCR0u2Me22AERiTd97RZ2f15sxj0EcKGrMpjeDdJH5_S-h2TbHVwFRpBNtf-hv_1CIf2nDEDMO5Ie6_H5e7lvQn-WdtIQ7tq5kIXDVzfjJ4fwhj1iiWICBhWFp8_GwBCEh3qScA254pVe4-ldiQEMUJRyb5rw; sess-at-acbuk=DLUYo3CYdKscZXODu09t9OmdKcHkVhUSqkXsmabJtzA=; sst-acbuk=Sst1|PQIKzJ8kDe4PiRUnljBWrQXlCRm4St4__hjSfqQ9StWIb1k2mv1Mk-P3rplSyxR9cpzr6eEIVduhFsKXU8C-QzWGjfWV7KVZS6D71rtTKkp-4-5cWU8_cG45HFwZcrMH7d24iIWicWsL5DJVEKhpzi13OK-XycQkE0o7n8TVjDWquNu6xLDGDGmpbEslZyXwEPbh44ykxEFI6Ek7nk4pt4WUV2XygTpvPLBw5jdrgXGocXBh2AKd2Tjg73Dl1-pq5NFueKQFQyDYI58uSSiBSKXD3lUJFvq4Hqx_mIUGwUYq-Jg; session-id-time=2082787201l; session-token="WJj4L59M3z73q73kP5qN5itWtt+co2HEzbdtMysnZ4tu489uIGTx2NFrKA6jzpYRBus8NEZTWIlYZRXRYjLMHwOeYOfcbh9tTT/+W/zKNn1gBEN6D8MkCGaG34dagJN7zZKTE1E/rEBehuKyeLn3S5S2HE3xtJpZLcDDx0EAgkG4IkuGklUTXuYYJ1WMMJq6onYXqgng5rci90j05bpxKPCmAa91rgGDmQddd6+WYfNVSH/Cck/B4XLM5YA3p+af4DutDjTx34c="; x-acbuk="4j1wrRMt0esa9BSi9mDIf1ghFIqo7nwvwEb4j9zIbpQjclBHXu2W05Y@Ax91YiYf"; rxc=AHUAebwdRiVXPnuJLCs; csm-hit=s-6SK7MBBY829GX7H8P0YJ|1773474397373' \
+  -H 'device-memory: 8' \
+  -H 'dnt: 1' \
+  -H 'downlink: 10' \
+  -H 'dpr: 2' \
+  -H 'ect: 4g' \
+  -H 'origin: https://www.amazon.co.uk' \
+  -H 'priority: u=1, i' \
+  -H 'referer: https://www.amazon.co.uk/s?i=baby&rh=n%3A59624031%2Cn%3A60041031%2Cp_36%3A-25000%2Cp_6%3AA3P5ROKL5A1OLE&dc&ds=v1%3AAjU8Y%2BOyOLC0cl8SBUN0jD7EIZEBAYQ1GMZoQzYNimk&qid=1773474192&rnid=59624031&ref=sr_nr_n_12' \
+  -H 'rtt: 50' \
+  -H 'sec-ch-device-memory: 8' \
+  -H 'sec-ch-dpr: 2' \
+  -H 'sec-ch-ua: "Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"' \
+  -H 'sec-ch-ua-full-version-list: "Not:A-Brand";v="99.0.0.0", "Google Chrome";v="145.0.7632.162", "Chromium";v="145.0.7632.162"' \
+  -H 'sec-ch-ua-mobile: ?1' \
+  -H 'sec-ch-ua-platform: "Android"' \
+  -H 'sec-ch-ua-platform-version: "6.0"' \
+  -H 'sec-ch-viewport-width: 718' \
+  -H 'sec-fetch-dest: empty' \
+  -H 'sec-fetch-mode: cors' \
+  -H 'sec-fetch-site: same-origin' \
+  -H 'user-agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.36' \
+  -H 'viewport-width: 718' \
+  -H 'x-amazon-rush-fingerprints: AmazonRushAssetLoader:1202F8AA9B9E3A62A246BF3FA42812770110C222|AmazonRushFramework:621B9D06699A859AE9596BD416D32E027F5D6887|AmazonRushRouter:7F46928D7BB05F83EBBEE2D03631C5A4421B06E7' \
+  -H 'x-amazon-s-fallback-url: https://www.amazon.co.uk/s?dc&i=baby&page=2&qid=1773474396&ref=is_ps_1&rh=n%3A59624031%2Cn%3A60041031%2Cp_36%3A-25000%2Cp_6%3AA3P5ROKL5A1OLE&rnid=59624031&xpid=RkdtSwvLcj3gl' \
+  -H 'x-amazon-s-mismatch-behavior: FALLBACK' \
+  -H 'x-amazon-s-swrs-version: 1CD899FADDFF7D64D5E5D106DA0D6E7A,D41D8CD98F00B204E9800998ECF8427E' \
+  -H 'x-requested-with: XMLHttpRequest' \
+  --data-raw '{"progressiveScroll":true,"wIndexMainSlot":29,"customer-action":"query"}'
+
+#safety and equipment
+curl 'https://www.amazon.co.uk/s/query?dc&i=baby&page=2&qid=1773474396&ref=is_ps_1&rh=n%3A59624031%2Cn%3A60041031%2Cp_36%3A-25000%2Cp_6%3AA3P5ROKL5A1OLE&rnid=59624031&xpid=RkdtSwvLcj3gl' \
+  -H 'accept: text/html,image/webp,*/*' \
+  -H 'accept-language: en-GB,en-US;q=0.9,en;q=0.8' \
+  -H 'content-type: application/json' \
+  -b 'av-timezone=Europe/London; sid="uxeajlJbiebjr+kwwSs9gw==|zAcHRy8SEYThjDMY7l9mJafNPwUBJLltSc0yZNqH4zE="; session-id=258-9999214-2659016; ubid-acbuk=258-6683563-7382531; x-amz-captcha-1=1771167815011582; x-amz-captcha-2=4pFJZyXlarlm3rUTTNCJrw==; adobeujs-optin=%7B%22aam%22%3Atrue%2C%22adcloud%22%3Atrue%2C%22aa%22%3Atrue%2C%22campaign%22%3Afalse%2C%22ecid%22%3Atrue%2C%22livefyre%22%3Afalse%2C%22target%22%3Atrue%2C%22mediaaa%22%3Afalse%7D; AMCV_5E35755F5B7C1B910A495C46%40AdobeOrg=179643557%7CMCIDTS%7C20504%7CMCMID%7C46843396787015343481708535304622141378%7CMCAAMLH-1772126769%7C6%7CMCAAMB-1772126769%7CRKhpRz8krg2tLO6pguXWp5olkAcUniQYPHaMWWgdJ3xzPWQmdj0y%7CMCOPTOUT-1771529169s%7CNONE%7CvVersion%7C5.5.0; adcloud={%22_les_v%22:%22y%2Camazon.co.uk%2C1771523769%22}; mbox=session#07e60fd7741241019427d4a44abf399c#1771523831|PC#07e60fd7741241019427d4a44abf399c.37_0#1834766771; rx=AQCkCqiajoZLHW0hMKCb0OLopag=@Ac2brGk=; cwr_u=811c58e4-3941-431c-b7bf-a879cfcc17cc; ttc=1773090221234; AMCV_A7493BC75245ACD20A490D4D%40AdobeOrg=1585540135%7CMCIDTS%7C20522%7CMCMID%7C54414993268015296872104279568591001625%7CMCAAMLH-1773784448%7C6%7CMCAAMB-1773784448%7CRKhpRz8krg2tLO6pguXWp5olkAcUniQYPHaMWWgdJ3xzPWQmdj0y%7CMCOPTOUT-1773186848s%7CNONE%7CMCAID%7CNONE%7CvVersion%7C4.4.0; s_ev15=%5B%5B%27NSGoogle%27%2C%271773179736015%27%5D%5D; ph_phc_tGCcl9SINhy3N0zy98fdlWrc1ppQ67KJ8pZMzVZOECH_posthog=%7B%22distinct_id%22%3A%22amzn1.account.ocid.A314OZCIOAXLY7%22%2C%22%24sesid%22%3A%5B1773427542142%2C%22019ce884-a746-7034-9ead-965e0cde8adf%22%2C1773427533638%5D%2C%22%24epp%22%3Atrue%7D; lc-acbuk=en_GB; i18n-prefs=GBP; sso-state-acbuk=Xdsso|ZQHE2QRZQK6ucYXQ6xkLLdUiCchBYpWfJ-_0dn3aw_jCrPJEtD2j3BZBx7HR7bBPj0tgpYF2JVqYom1UiJsPkPk7JUoy5cZzabbCsFzbL0LcHmwO; at-acbuk=Atza|gQDcDeVJAwEBAvVZew4tIHFYT9H3sh-QgSAfau3-3QO9w0B-M253sVN8zQvVjxXJ0SKX8tongVHkwvQN4TDVUrtvChX-L7_hEYkhe5WIYFQt18M-FgpL8Lf7KOw9kKGKixbjfikrxqtAiWUHEVIoBg4Em3H1L1ZkXo4DmmF5llnzIGxRGoUZx1w2SNS8oP-htEXdQTGI-epBm-ozUoJEZ6j1vwMl04P1MOSMsn8T7hezWelXEcdx6m-Or0lCq2Xx1_YaieJr9ct0Gcjtlu08uyvjgNZbCR0u2Me22AERiTd97RZ2f15sxj0EcKGrMpjeDdJH5_S-h2TbHVwFRpBNtf-hv_1CIf2nDEDMO5Ie6_H5e7lvQn-WdtIQ7tq5kIXDVzfjJ4fwhj1iiWICBhWFp8_GwBCEh3qScA254pVe4-ldiQEMUJRyb5rw; sess-at-acbuk=DLUYo3CYdKscZXODu09t9OmdKcHkVhUSqkXsmabJtzA=; sst-acbuk=Sst1|PQIKzJ8kDe4PiRUnljBWrQXlCRm4St4__hjSfqQ9StWIb1k2mv1Mk-P3rplSyxR9cpzr6eEIVduhFsKXU8C-QzWGjfWV7KVZS6D71rtTKkp-4-5cWU8_cG45HFwZcrMH7d24iIWicWsL5DJVEKhpzi13OK-XycQkE0o7n8TVjDWquNu6xLDGDGmpbEslZyXwEPbh44ykxEFI6Ek7nk4pt4WUV2XygTpvPLBw5jdrgXGocXBh2AKd2Tjg73Dl1-pq5NFueKQFQyDYI58uSSiBSKXD3lUJFvq4Hqx_mIUGwUYq-Jg; session-id-time=2082787201l; session-token="WJj4L59M3z73q73kP5qN5itWtt+co2HEzbdtMysnZ4tu489uIGTx2NFrKA6jzpYRBus8NEZTWIlYZRXRYjLMHwOeYOfcbh9tTT/+W/zKNn1gBEN6D8MkCGaG34dagJN7zZKTE1E/rEBehuKyeLn3S5S2HE3xtJpZLcDDx0EAgkG4IkuGklUTXuYYJ1WMMJq6onYXqgng5rci90j05bpxKPCmAa91rgGDmQddd6+WYfNVSH/Cck/B4XLM5YA3p+af4DutDjTx34c="; x-acbuk="4j1wrRMt0esa9BSi9mDIf1ghFIqo7nwvwEb4j9zIbpQjclBHXu2W05Y@Ax91YiYf"; rxc=AHUAebwdRiVXPnuJLCs; csm-hit=s-6SK7MBBY829GX7H8P0YJ|1773474397373' \
+  -H 'device-memory: 8' \
+  -H 'dnt: 1' \
+  -H 'downlink: 10' \
+  -H 'dpr: 2' \
+  -H 'ect: 4g' \
+  -H 'origin: https://www.amazon.co.uk' \
+  -H 'priority: u=1, i' \
+  -H 'referer: https://www.amazon.co.uk/s?i=baby&rh=n%3A59624031%2Cn%3A60041031%2Cp_36%3A-25000%2Cp_6%3AA3P5ROKL5A1OLE&dc&ds=v1%3AAjU8Y%2BOyOLC0cl8SBUN0jD7EIZEBAYQ1GMZoQzYNimk&qid=1773474192&rnid=59624031&ref=sr_nr_n_12' \
+  -H 'rtt: 50' \
+  -H 'sec-ch-device-memory: 8' \
+  -H 'sec-ch-dpr: 2' \
+  -H 'sec-ch-ua: "Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"' \
+  -H 'sec-ch-ua-full-version-list: "Not:A-Brand";v="99.0.0.0", "Google Chrome";v="145.0.7632.162", "Chromium";v="145.0.7632.162"' \
+  -H 'sec-ch-ua-mobile: ?1' \
+  -H 'sec-ch-ua-platform: "Android"' \
+  -H 'sec-ch-ua-platform-version: "6.0"' \
+  -H 'sec-ch-viewport-width: 718' \
+  -H 'sec-fetch-dest: empty' \
+  -H 'sec-fetch-mode: cors' \
+  -H 'sec-fetch-site: same-origin' \
+  -H 'user-agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.36' \
+  -H 'viewport-width: 718' \
+  -H 'x-amazon-rush-fingerprints: AmazonRushAssetLoader:1202F8AA9B9E3A62A246BF3FA42812770110C222|AmazonRushFramework:621B9D06699A859AE9596BD416D32E027F5D6887|AmazonRushRouter:7F46928D7BB05F83EBBEE2D03631C5A4421B06E7' \
+  -H 'x-amazon-s-fallback-url: https://www.amazon.co.uk/s?dc&i=baby&page=2&qid=1773474396&ref=is_ps_1&rh=n%3A59624031%2Cn%3A60041031%2Cp_36%3A-25000%2Cp_6%3AA3P5ROKL5A1OLE&rnid=59624031&xpid=RkdtSwvLcj3gl' \
+  -H 'x-amazon-s-mismatch-behavior: FALLBACK' \
+  -H 'x-amazon-s-swrs-version: 1CD899FADDFF7D64D5E5D106DA0D6E7A,D41D8CD98F00B204E9800998ECF8427E' \
+  -H 'x-requested-with: XMLHttpRequest' \
+  --data-raw '{"progressiveScroll":true,"wIndexMainSlot":29,"customer-action":"query"}'7
+
+#soothers and teethers
+curl 'https://www.amazon.co.uk/s/query?c=ts&dc&i=baby&k=Soothers%20%26%20Teethers&page=2&qid=1773474442&ref=is_ps_1&rh=n%3A59624031%2Cn%3A60044031%2Cp_36%3A-25000%2Cp_6%3AA3P5ROKL5A1OLE&ts_id=60044031&xpid=xm92o0oKy-DNy' \
+  -H 'accept: text/html,image/webp,*/*' \
+  -H 'accept-language: en-GB,en-US;q=0.9,en;q=0.8' \
+  -H 'content-type: application/json' \
+  -b 'av-timezone=Europe/London; sid="uxeajlJbiebjr+kwwSs9gw==|zAcHRy8SEYThjDMY7l9mJafNPwUBJLltSc0yZNqH4zE="; session-id=258-9999214-2659016; ubid-acbuk=258-6683563-7382531; x-amz-captcha-1=1771167815011582; x-amz-captcha-2=4pFJZyXlarlm3rUTTNCJrw==; adobeujs-optin=%7B%22aam%22%3Atrue%2C%22adcloud%22%3Atrue%2C%22aa%22%3Atrue%2C%22campaign%22%3Afalse%2C%22ecid%22%3Atrue%2C%22livefyre%22%3Afalse%2C%22target%22%3Atrue%2C%22mediaaa%22%3Afalse%7D; AMCV_5E35755F5B7C1B910A495C46%40AdobeOrg=179643557%7CMCIDTS%7C20504%7CMCMID%7C46843396787015343481708535304622141378%7CMCAAMLH-1772126769%7C6%7CMCAAMB-1772126769%7CRKhpRz8krg2tLO6pguXWp5olkAcUniQYPHaMWWgdJ3xzPWQmdj0y%7CMCOPTOUT-1771529169s%7CNONE%7CvVersion%7C5.5.0; adcloud={%22_les_v%22:%22y%2Camazon.co.uk%2C1771523769%22}; mbox=session#07e60fd7741241019427d4a44abf399c#1771523831|PC#07e60fd7741241019427d4a44abf399c.37_0#1834766771; rx=AQCkCqiajoZLHW0hMKCb0OLopag=@Ac2brGk=; cwr_u=811c58e4-3941-431c-b7bf-a879cfcc17cc; ttc=1773090221234; AMCV_A7493BC75245ACD20A490D4D%40AdobeOrg=1585540135%7CMCIDTS%7C20522%7CMCMID%7C54414993268015296872104279568591001625%7CMCAAMLH-1773784448%7C6%7CMCAAMB-1773784448%7CRKhpRz8krg2tLO6pguXWp5olkAcUniQYPHaMWWgdJ3xzPWQmdj0y%7CMCOPTOUT-1773186848s%7CNONE%7CMCAID%7CNONE%7CvVersion%7C4.4.0; s_ev15=%5B%5B%27NSGoogle%27%2C%271773179736015%27%5D%5D; ph_phc_tGCcl9SINhy3N0zy98fdlWrc1ppQ67KJ8pZMzVZOECH_posthog=%7B%22distinct_id%22%3A%22amzn1.account.ocid.A314OZCIOAXLY7%22%2C%22%24sesid%22%3A%5B1773427542142%2C%22019ce884-a746-7034-9ead-965e0cde8adf%22%2C1773427533638%5D%2C%22%24epp%22%3Atrue%7D; lc-acbuk=en_GB; i18n-prefs=GBP; sso-state-acbuk=Xdsso|ZQHE2QRZQK6ucYXQ6xkLLdUiCchBYpWfJ-_0dn3aw_jCrPJEtD2j3BZBx7HR7bBPj0tgpYF2JVqYom1UiJsPkPk7JUoy5cZzabbCsFzbL0LcHmwO; at-acbuk=Atza|gQDcDeVJAwEBAvVZew4tIHFYT9H3sh-QgSAfau3-3QO9w0B-M253sVN8zQvVjxXJ0SKX8tongVHkwvQN4TDVUrtvChX-L7_hEYkhe5WIYFQt18M-FgpL8Lf7KOw9kKGKixbjfikrxqtAiWUHEVIoBg4Em3H1L1ZkXo4DmmF5llnzIGxRGoUZx1w2SNS8oP-htEXdQTGI-epBm-ozUoJEZ6j1vwMl04P1MOSMsn8T7hezWelXEcdx6m-Or0lCq2Xx1_YaieJr9ct0Gcjtlu08uyvjgNZbCR0u2Me22AERiTd97RZ2f15sxj0EcKGrMpjeDdJH5_S-h2TbHVwFRpBNtf-hv_1CIf2nDEDMO5Ie6_H5e7lvQn-WdtIQ7tq5kIXDVzfjJ4fwhj1iiWICBhWFp8_GwBCEh3qScA254pVe4-ldiQEMUJRyb5rw; sess-at-acbuk=DLUYo3CYdKscZXODu09t9OmdKcHkVhUSqkXsmabJtzA=; sst-acbuk=Sst1|PQIKzJ8kDe4PiRUnljBWrQXlCRm4St4__hjSfqQ9StWIb1k2mv1Mk-P3rplSyxR9cpzr6eEIVduhFsKXU8C-QzWGjfWV7KVZS6D71rtTKkp-4-5cWU8_cG45HFwZcrMH7d24iIWicWsL5DJVEKhpzi13OK-XycQkE0o7n8TVjDWquNu6xLDGDGmpbEslZyXwEPbh44ykxEFI6Ek7nk4pt4WUV2XygTpvPLBw5jdrgXGocXBh2AKd2Tjg73Dl1-pq5NFueKQFQyDYI58uSSiBSKXD3lUJFvq4Hqx_mIUGwUYq-Jg; session-id-time=2082787201l; session-token="WJj4L59M3z73q73kP5qN5itWtt+co2HEzbdtMysnZ4tu489uIGTx2NFrKA6jzpYRBus8NEZTWIlYZRXRYjLMHwOeYOfcbh9tTT/+W/zKNn1gBEN6D8MkCGaG34dagJN7zZKTE1E/rEBehuKyeLn3S5S2HE3xtJpZLcDDx0EAgkG4IkuGklUTXuYYJ1WMMJq6onYXqgng5rci90j05bpxKPCmAa91rgGDmQddd6+WYfNVSH/Cck/B4XLM5YA3p+af4DutDjTx34c="; x-acbuk="4j1wrRMt0esa9BSi9mDIf1ghFIqo7nwvwEb4j9zIbpQjclBHXu2W05Y@Ax91YiYf"; rxc=AHUAebzLRiVXPnuJACs; csm-hit=s-DM5DBVW74VDNQJQMC4C2|1773474443864' \
+  -H 'device-memory: 8' \
+  -H 'dnt: 1' \
+  -H 'downlink: 10' \
+  -H 'dpr: 2' \
+  -H 'ect: 4g' \
+  -H 'origin: https://www.amazon.co.uk' \
+  -H 'priority: u=1, i' \
+  -H 'referer: https://www.amazon.co.uk/s?keywords=Soothers+%26+Teethers&rh=n%3A59624031%2Cn%3A60044031%2Cp_36%3A-25000%2Cp_6%3AA3P5ROKL5A1OLE&dc&c=ts&ts_id=60044031&ref=sr_nr_n_15' \
+  -H 'rtt: 50' \
+  -H 'sec-ch-device-memory: 8' \
+  -H 'sec-ch-dpr: 2' \
+  -H 'sec-ch-ua: "Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"' \
+  -H 'sec-ch-ua-full-version-list: "Not:A-Brand";v="99.0.0.0", "Google Chrome";v="145.0.7632.162", "Chromium";v="145.0.7632.162"' \
+  -H 'sec-ch-ua-mobile: ?1' \
+  -H 'sec-ch-ua-platform: "Android"' \
+  -H 'sec-ch-ua-platform-version: "6.0"' \
+  -H 'sec-ch-viewport-width: 718' \
+  -H 'sec-fetch-dest: empty' \
+  -H 'sec-fetch-mode: cors' \
+  -H 'sec-fetch-site: same-origin' \
+  -H 'user-agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.36' \
+  -H 'viewport-width: 718' \
+  -H 'x-amazon-rush-fingerprints: AmazonRushAssetLoader:1202F8AA9B9E3A62A246BF3FA42812770110C222|AmazonRushFramework:621B9D06699A859AE9596BD416D32E027F5D6887|AmazonRushRouter:7F46928D7BB05F83EBBEE2D03631C5A4421B06E7' \
+  -H 'x-amazon-s-fallback-url: https://www.amazon.co.uk/s?c=ts&dc&i=baby&k=Soothers%20%26%20Teethers&page=2&qid=1773474442&ref=is_ps_1&rh=n%3A59624031%2Cn%3A60044031%2Cp_36%3A-25000%2Cp_6%3AA3P5ROKL5A1OLE&ts_id=60044031&xpid=xm92o0oKy-DNy' \
+  -H 'x-amazon-s-mismatch-behavior: FALLBACK' \
+  -H 'x-amazon-s-swrs-version: 1CD899FADDFF7D64D5E5D106DA0D6E7A,D41D8CD98F00B204E9800998ECF8427E' \
+  -H 'x-requested-with: XMLHttpRequest' \
+  --data-raw '{"progressiveScroll":true,"wIndexMainSlot":34,"customer-action":"query"}'
+
+#prams and accessories
+curl 'https://www.amazon.co.uk/s/query?dc&i=baby&page=2&qid=1773474473&ref=is_ps_1&rh=n%3A59624031%2Cn%3A60043031%2Cp_6%3AA3P5ROKL5A1OLE%2Cp_36%3A-25000&rnid=59624031&xpid=-apcfEdNGPfzC' \
+  -H 'accept: text/html,image/webp,*/*' \
+  -H 'accept-language: en-GB,en-US;q=0.9,en;q=0.8' \
+  -H 'content-type: application/json' \
+  -b 'av-timezone=Europe/London; sid="uxeajlJbiebjr+kwwSs9gw==|zAcHRy8SEYThjDMY7l9mJafNPwUBJLltSc0yZNqH4zE="; session-id=258-9999214-2659016; ubid-acbuk=258-6683563-7382531; x-amz-captcha-1=1771167815011582; x-amz-captcha-2=4pFJZyXlarlm3rUTTNCJrw==; adobeujs-optin=%7B%22aam%22%3Atrue%2C%22adcloud%22%3Atrue%2C%22aa%22%3Atrue%2C%22campaign%22%3Afalse%2C%22ecid%22%3Atrue%2C%22livefyre%22%3Afalse%2C%22target%22%3Atrue%2C%22mediaaa%22%3Afalse%7D; AMCV_5E35755F5B7C1B910A495C46%40AdobeOrg=179643557%7CMCIDTS%7C20504%7CMCMID%7C46843396787015343481708535304622141378%7CMCAAMLH-1772126769%7C6%7CMCAAMB-1772126769%7CRKhpRz8krg2tLO6pguXWp5olkAcUniQYPHaMWWgdJ3xzPWQmdj0y%7CMCOPTOUT-1771529169s%7CNONE%7CvVersion%7C5.5.0; adcloud={%22_les_v%22:%22y%2Camazon.co.uk%2C1771523769%22}; mbox=session#07e60fd7741241019427d4a44abf399c#1771523831|PC#07e60fd7741241019427d4a44abf399c.37_0#1834766771; rx=AQCkCqiajoZLHW0hMKCb0OLopag=@Ac2brGk=; cwr_u=811c58e4-3941-431c-b7bf-a879cfcc17cc; ttc=1773090221234; AMCV_A7493BC75245ACD20A490D4D%40AdobeOrg=1585540135%7CMCIDTS%7C20522%7CMCMID%7C54414993268015296872104279568591001625%7CMCAAMLH-1773784448%7C6%7CMCAAMB-1773784448%7CRKhpRz8krg2tLO6pguXWp5olkAcUniQYPHaMWWgdJ3xzPWQmdj0y%7CMCOPTOUT-1773186848s%7CNONE%7CMCAID%7CNONE%7CvVersion%7C4.4.0; s_ev15=%5B%5B%27NSGoogle%27%2C%271773179736015%27%5D%5D; ph_phc_tGCcl9SINhy3N0zy98fdlWrc1ppQ67KJ8pZMzVZOECH_posthog=%7B%22distinct_id%22%3A%22amzn1.account.ocid.A314OZCIOAXLY7%22%2C%22%24sesid%22%3A%5B1773427542142%2C%22019ce884-a746-7034-9ead-965e0cde8adf%22%2C1773427533638%5D%2C%22%24epp%22%3Atrue%7D; lc-acbuk=en_GB; i18n-prefs=GBP; sso-state-acbuk=Xdsso|ZQHE2QRZQK6ucYXQ6xkLLdUiCchBYpWfJ-_0dn3aw_jCrPJEtD2j3BZBx7HR7bBPj0tgpYF2JVqYom1UiJsPkPk7JUoy5cZzabbCsFzbL0LcHmwO; at-acbuk=Atza|gQDcDeVJAwEBAvVZew4tIHFYT9H3sh-QgSAfau3-3QO9w0B-M253sVN8zQvVjxXJ0SKX8tongVHkwvQN4TDVUrtvChX-L7_hEYkhe5WIYFQt18M-FgpL8Lf7KOw9kKGKixbjfikrxqtAiWUHEVIoBg4Em3H1L1ZkXo4DmmF5llnzIGxRGoUZx1w2SNS8oP-htEXdQTGI-epBm-ozUoJEZ6j1vwMl04P1MOSMsn8T7hezWelXEcdx6m-Or0lCq2Xx1_YaieJr9ct0Gcjtlu08uyvjgNZbCR0u2Me22AERiTd97RZ2f15sxj0EcKGrMpjeDdJH5_S-h2TbHVwFRpBNtf-hv_1CIf2nDEDMO5Ie6_H5e7lvQn-WdtIQ7tq5kIXDVzfjJ4fwhj1iiWICBhWFp8_GwBCEh3qScA254pVe4-ldiQEMUJRyb5rw; sess-at-acbuk=DLUYo3CYdKscZXODu09t9OmdKcHkVhUSqkXsmabJtzA=; sst-acbuk=Sst1|PQIKzJ8kDe4PiRUnljBWrQXlCRm4St4__hjSfqQ9StWIb1k2mv1Mk-P3rplSyxR9cpzr6eEIVduhFsKXU8C-QzWGjfWV7KVZS6D71rtTKkp-4-5cWU8_cG45HFwZcrMH7d24iIWicWsL5DJVEKhpzi13OK-XycQkE0o7n8TVjDWquNu6xLDGDGmpbEslZyXwEPbh44ykxEFI6Ek7nk4pt4WUV2XygTpvPLBw5jdrgXGocXBh2AKd2Tjg73Dl1-pq5NFueKQFQyDYI58uSSiBSKXD3lUJFvq4Hqx_mIUGwUYq-Jg; session-id-time=2082787201l; session-token="sPGTtDTm5aWHUvAON2DjMXIHgVJU2UxOapgCVGDkoGvIrqFpbS3CfXmpvfcuend8n/sGfoHowxplDhdNl08N6pI4unwD21xtYC88WumQ/cnwXR1wbXbZr+Ln80HE/NozSCv0a/IZ2g4Opz1tEAovgZsoaK63V/WjACiTad2R6t2Qvg9uXs/u4TNh3QDwdG2fOBdi7+6K/sw6DIVNuZh7Ay1DmeJIHTt3CWA42u+2Sdb/ojIoqMnHNUvYvpZUOvAaS5ZFJrDMsX0="; x-acbuk="Qc@ZYQtbbZePcVUqzn5EDewyPwNmLdvXBDGvE?l0T8mrffLFfD4Nh1vV5hmKQoQd"; rxc=AHUAebzrRiVXPnuJ7ys; csm-hit=s-WADZCCEPSXE4PZWS5DAW|1773474474908' \
+  -H 'device-memory: 8' \
+  -H 'dnt: 1' \
+  -H 'downlink: 10' \
+  -H 'dpr: 2' \
+  -H 'ect: 4g' \
+  -H 'origin: https://www.amazon.co.uk' \
+  -H 'priority: u=1, i' \
+  -H 'referer: https://www.amazon.co.uk/s?i=baby&rh=n%3A59624031%2Cn%3A60043031%2Cp_6%3AA3P5ROKL5A1OLE%2Cp_36%3A-25000&dc&ds=v1%3A4vn3WlWhQLsrHQTc2cw4goZPuMxuOCuFTinGw7XL3bo&qid=1773474464&rnid=59624031&ref=sr_nr_n_16' \
+  -H 'rtt: 50' \
+  -H 'sec-ch-device-memory: 8' \
+  -H 'sec-ch-dpr: 2' \
+  -H 'sec-ch-ua: "Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"' \
+  -H 'sec-ch-ua-full-version-list: "Not:A-Brand";v="99.0.0.0", "Google Chrome";v="145.0.7632.162", "Chromium";v="145.0.7632.162"' \
+  -H 'sec-ch-ua-mobile: ?1' \
+  -H 'sec-ch-ua-platform: "Android"' \
+  -H 'sec-ch-ua-platform-version: "6.0"' \
+  -H 'sec-ch-viewport-width: 718' \
+  -H 'sec-fetch-dest: empty' \
+  -H 'sec-fetch-mode: cors' \
+  -H 'sec-fetch-site: same-origin' \
+  -H 'user-agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.36' \
+  -H 'viewport-width: 718' \
+  -H 'x-amazon-rush-fingerprints: AmazonRushAssetLoader:1202F8AA9B9E3A62A246BF3FA42812770110C222|AmazonRushFramework:621B9D06699A859AE9596BD416D32E027F5D6887|AmazonRushRouter:7F46928D7BB05F83EBBEE2D03631C5A4421B06E7' \
+  -H 'x-amazon-s-fallback-url: https://www.amazon.co.uk/s?dc&i=baby&page=2&qid=1773474473&ref=is_ps_1&rh=n%3A59624031%2Cn%3A60043031%2Cp_6%3AA3P5ROKL5A1OLE%2Cp_36%3A-25000&rnid=59624031&xpid=-apcfEdNGPfzC' \
+  -H 'x-amazon-s-mismatch-behavior: FALLBACK' \
+  -H 'x-amazon-s-swrs-version: 1CD899FADDFF7D64D5E5D106DA0D6E7A,D41D8CD98F00B204E9800998ECF8427E' \
+  -H 'x-requested-with: XMLHttpRequest' \
+  --data-raw '{"progressiveScroll":true,"wIndexMainSlot":29,"customer-action":"query"}'
